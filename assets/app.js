@@ -94,8 +94,32 @@
     return !!src && src.indexOf(CONFIG.uploadDir + "/") === 0 && src.indexOf("..") === -1;
   }
 
+  var SUPPORTED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp", "image/gif", "image/avif"];
+
+  /* 从粘贴事件的 clipboardData 中提取图片文件（截图、复制的图片等） */
+  function clipboardImageFiles(clipboardData) {
+    if (!clipboardData) return [];
+    var files = [];
+    var items = clipboardData.items || [];
+    for (var i = 0; i < items.length; i++) {
+      var item = items[i];
+      if (item && item.kind === "file" && SUPPORTED_IMAGE_TYPES.indexOf(item.type) !== -1) {
+        var file = item.getAsFile && item.getAsFile();
+        if (file) files.push(file);
+      }
+    }
+    if (!files.length && clipboardData.files) {
+      for (var j = 0; j < clipboardData.files.length; j++) {
+        var f = clipboardData.files[j];
+        if (f && SUPPORTED_IMAGE_TYPES.indexOf(f.type) !== -1) files.push(f);
+      }
+    }
+    return files;
+  }
+
   var api = { filterItems: filterItems, isSafeUrl: isSafeUrl, slugify: slugify,
-              applyChange: applyChange, isUploadedPath: isUploadedPath, itemSearchText: itemSearchText };
+              applyChange: applyChange, isUploadedPath: isUploadedPath, itemSearchText: itemSearchText,
+              clipboardImageFiles: clipboardImageFiles };
   if (typeof module !== "undefined" && module.exports) { module.exports = api; }
   if (typeof document === "undefined") return;
 
@@ -104,7 +128,7 @@
     data: null, items: [], categories: [],
     filters: { query: "", type: "all", category: "all", sort: "newest" },
     admin: { token: sessionStorage.getItem(TOKEN_KEY) || "", login: "" },
-    editingId: ""
+    editingId: "", quickFiles: []
   };
   var $ = function (id) { return document.getElementById(id); };
 
@@ -464,13 +488,52 @@
     $("media-url-label").textContent = isVideo ? "视频 URL（mp4 / webm 外链）*" : "或填写图片 URL";
   }
 
+  /* 快速上传待传图片：选择 / 拖拽 / 粘贴都往同一列表追加，可连续粘贴多张 */
+  function renderQuickPreviews() {
+    var box = $("quick-previews");
+    box.innerHTML = "";
+    state.quickFiles.forEach(function (file, idx) {
+      var fig = document.createElement("figure");
+      fig.className = "quick-preview-item";
+      var img = document.createElement("img");
+      img.src = URL.createObjectURL(file);
+      img.alt = file.name || "待上传图片";
+      var remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "quick-preview-remove";
+      remove.textContent = "×";
+      remove.setAttribute("aria-label", "移除这张图片");
+      remove.addEventListener("click", function () {
+        state.quickFiles.splice(idx, 1);
+        renderQuickPreviews();
+      });
+      fig.appendChild(img);
+      fig.appendChild(remove);
+      box.appendChild(fig);
+    });
+  }
+
+  function addQuickFiles(fileList) {
+    var added = 0, rejected = 0;
+    Array.prototype.forEach.call(fileList || [], function (file) {
+      if (file && SUPPORTED_IMAGE_TYPES.indexOf(file.type) !== -1) {
+        state.quickFiles.push(file);
+        added++;
+      } else { rejected++; }
+    });
+    if (added) renderQuickPreviews();
+    if (rejected) toast("有 " + rejected + " 个文件不是支持的图片格式（JPG / PNG / WebP / GIF / AVIF），已跳过");
+    return added;
+  }
+
   function openEditor(item) {
     state.editingId = item ? item.id : "";
     var quick = !item;
     $("editor-quick").hidden = !quick;
     $("editor-full").hidden = quick;
     $("quick-file").value = "";
-    $("quick-previews").innerHTML = "";
+    state.quickFiles = [];
+    renderQuickPreviews();
     ["field-title", "field-category", "field-prompt"].forEach(function (id) {
       $(id).required = !quick;
     });
@@ -552,9 +615,9 @@
 
   /* 快速上传：只传图片，生成待解析草稿，Muse 解析后补全并发布 */
   async function submitQuickUpload(errorEl, progressEl, submitBtn) {
-    var files = Array.prototype.slice.call($("quick-file").files || []);
+    var files = state.quickFiles.slice();
     if (!files.length) {
-      errorEl.textContent = "请先选择至少一张图片。"; errorEl.hidden = false; return;
+      errorEl.textContent = "请先选择、拖拽或粘贴至少一张图片。"; errorEl.hidden = false; return;
     }
     submitBtn.disabled = true;
     try {
@@ -746,12 +809,8 @@
     });
     $("editor-form").addEventListener("submit", submitEditor);
     $("quick-file").addEventListener("change", function (ev) {
-      var box = $("quick-previews"); box.innerHTML = "";
-      Array.prototype.forEach.call(ev.target.files || [], function (file) {
-        var img = document.createElement("img");
-        img.src = URL.createObjectURL(file); img.alt = file.name;
-        box.appendChild(img);
-      });
+      addQuickFiles(ev.target.files);
+      ev.target.value = ""; // 清空以便再次选择同一文件、继续追加
     });
     var dz = $("quick-dropzone");
     ["dragover", "dragenter"].forEach(function (name) {
@@ -761,10 +820,43 @@
       dz.addEventListener(name, function (ev) { ev.preventDefault(); dz.classList.remove("drag-over"); });
     });
     dz.addEventListener("drop", function (ev) {
-      var files = ev.dataTransfer && ev.dataTransfer.files;
-      if (files && files.length) {
-        $("quick-file").files = files;
-        $("quick-file").dispatchEvent(new Event("change"));
+      addQuickFiles(ev.dataTransfer && ev.dataTransfer.files);
+    });
+    /* 粘贴上传：上传表单打开时，Ctrl+V / Cmd+V 粘贴剪贴板里的图片 */
+    $("editor-dialog").addEventListener("paste", function (ev) {
+      var files = clipboardImageFiles(ev.clipboardData);
+      if (!files.length) return; // 纯文本粘贴不拦截
+      var now = new Date();
+      var stamp = now.getFullYear() + String(now.getMonth() + 1).padStart(2, "0") +
+        String(now.getDate()).padStart(2, "0") + "-" +
+        String(now.getHours()).padStart(2, "0") + String(now.getMinutes()).padStart(2, "0") +
+        String(now.getSeconds()).padStart(2, "0");
+      files = files.map(function (file, i) {
+        if (file.name && !/^image\.(png|jpe?g|webp|gif|avif)$/i.test(file.name)) return file;
+        var ext = (file.type.split("/")[1] || "png").replace("jpeg", "jpg");
+        try {
+          return new File([file], "pasted-" + stamp + (files.length > 1 ? "-" + (i + 1) : "") + "." + ext,
+            { type: file.type, lastModified: now.getTime() });
+        } catch (e) { return file; }
+      });
+      if (!$("editor-quick").hidden) {
+        ev.preventDefault();
+        if (addQuickFiles(files)) {
+          toast("已粘贴 " + files.length + " 张图片（共 " + state.quickFiles.length + " 张待上传）");
+        }
+        return;
+      }
+      // 编辑表单：焦点不在文本框里时，粘贴图片替换当前媒体图
+      var tag = ev.target && ev.target.tagName;
+      if ($("field-type").value === "image" && tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+        ev.preventDefault();
+        try {
+          var dt = new DataTransfer();
+          dt.items.add(files[0]);
+          $("field-file").files = dt.files;
+          $("field-file").dispatchEvent(new Event("change"));
+          toast("已粘贴图片，保存后生效");
+        } catch (e) { /* 浏览器不支持时忽略，仍可用选择文件 */ }
       }
     });
     window.addEventListener("hashchange", function () {
