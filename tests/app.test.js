@@ -77,3 +77,20 @@ const pending = app.applyChange(data, { kind: "upsert", item: {
 }});
 assert.ok(!pending.data.categories.includes("未分类"), "待解析不新增分类");
 console.log("待解析草稿测试通过 ✔");
+
+// 粘贴上传：从 clipboardData 提取图片，忽略文本与不支持的格式
+const pastedPng = { name: "image.png", type: "image/png" };
+const pastedJpg = { name: "photo.jpg", type: "image/jpeg" };
+const clip = { items: [
+  { kind: "string", type: "text/plain", getAsFile: () => null },
+  { kind: "file", type: "image/png", getAsFile: () => pastedPng },
+  { kind: "file", type: "application/pdf", getAsFile: () => ({ name: "a.pdf", type: "application/pdf" }) },
+  { kind: "file", type: "image/jpeg", getAsFile: () => pastedJpg }
+], files: [] };
+assert.deepStrictEqual(app.clipboardImageFiles(clip), [pastedPng, pastedJpg], "粘贴提取图片文件");
+assert.deepStrictEqual(app.clipboardImageFiles({ items: [], files: [pastedPng, { name: "x.txt", type: "text/plain" }] }),
+  [pastedPng], "无 items 时回退 files 并过滤格式");
+assert.deepStrictEqual(app.clipboardImageFiles(null), [], "空剪贴板返回空");
+assert.deepStrictEqual(app.clipboardImageFiles({ items: [{ kind: "string", type: "text/html" }], files: [] }), [],
+  "纯文本粘贴不提取");
+console.log("粘贴上传测试通过 ✔");
