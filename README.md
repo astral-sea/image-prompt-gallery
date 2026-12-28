@@ -74,3 +74,9 @@ tests/app.test.js           纯函数与数据完整性测试
 - 更多字段：往 `prompt` / `generation.params` / `extra` 加键，前端按需展示。
 - 访客投稿/评论/账号体系：需引入后端（如 Cloudflare Workers + D1），
   现有 JSON 字段与关系表列一一对应，迁移成本低。
+
+## 自动解析与推送
+
+管理员上传图片后先存为待解析草稿（`extra.pendingAnalysis=true`），Muse 每 2 分钟检查一次，
+解析图片生成标题/分类/标签/中英文提示词后自动发布。Muse 通过本仓库专属部署密钥
+（`muse-deploy-image-prompt-gallery`，仅限本仓库）以 git 推送，无需逐次审批。
