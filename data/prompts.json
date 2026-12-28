@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20261228-134953-my6uyahdje3b",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月28日 13:49",
-      "category": "未分类",
+      "status": "published",
+      "title": "蓝蝶飘带 · 晴空花栏边的露背回眸",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "蓝蝶发饰",
+        "露背裙",
+        "晴空花海",
+        "半写实动漫"
       ],
-      "description": "",
+      "description": "深蓝露背裙与湛蓝晴空、蓝色绣球形成同色系呼应，银蓝蝴蝶发饰与飘带成为视觉锚点；人物背对镜头回眸、长发被风扬起，配合飞舞的白蝶与积云，把静态站姿拍出轻盈的夏日动感。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实动漫风人像插画，9:16竖幅大半身构图，一位成年女性站在户外木质栏杆边，身体背对镜头、侧身回眸看向观者，一只手轻扶栏杆，长发与裙摆被微风扬起：及腰栗棕色长发带空气刘海，发丝细腻蓬松、发梢带暖棕渐变；精致清透的妆容，湛蓝眼眸、长睫毛，脸颊带淡淡腮红，粉润唇色微张，肌肤白皙细腻带柔光；发侧佩戴蓝色蝴蝶与银色羽毛造型的发饰，垂落深蓝长飘带与细小银链，耳戴蓝宝石流苏耳坠；身穿深藏青色挂脖露背连衣裙，颈部为蕾丝立领，整个后背大面积露背、腰部V形收束并点缀金色小坠饰，裙身为带光泽的缎面，短款百褶裙摆边缘绣银色藤蔓花纹，内衬浅蓝灰色荷叶边；背景是明亮的夏日晴空，湛蓝天空与蓬松白云，白色与蓝色蝴蝶在空中飞舞，栏杆两侧开满蓝色绣球花与白色小雏菊，远处隐约可见水面与绿意；正午阳光明媚通透，逆光勾勒发丝与肩背轮廓，浅景深，缎面、刺绣、发丝与花瓣细节清晰，色彩饱和清新，无文字、无水印。",
+        "en": "Semi-realistic anime-style portrait illustration, 9:16 vertical three-quarter composition, an adult woman standing by an outdoor wooden railing, her back to the camera as she turns her head to glance back at the viewer, one hand resting lightly on the railing, long hair and skirt lifted by a gentle breeze: waist-length chestnut-brown hair with wispy bangs, fine voluminous strands with warm brown gradient tips; refined luminous makeup, vivid blue eyes with long lashes, a soft blush on her cheeks, rosy pink lips slightly parted, fair delicate skin with a soft glow; a blue butterfly and silver feather hair ornament on the side of her head with long deep-blue ribbons and fine silver chains trailing down, blue gemstone tassel earrings; wearing a deep navy halter-neck backless dress with a lace choker collar, a fully open back tapering to a V at the waist accented by a small gold pendant charm, lustrous satin fabric, a short pleated skirt hem embroidered with silver vine patterns over a pale blue-grey ruffled underskirt; background is a bright summer sky, vivid blue with fluffy white clouds, white and blue butterflies fluttering in the air, blue hydrangeas and white daisies blooming along both sides of the railing, a hint of water and greenery in the far distance; bright midday sunlight, backlight rimming her hair and shoulders, shallow depth of field, crisp detail in satin, embroidery, hair strands and petals, fresh saturated colors, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, dull colors, overcast sky, harsh shadows, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实动漫人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月28日 13:49",
+        "alt": "蓝蝶飘带 · 晴空花栏边的露背回眸",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-28T05:49:54.961Z",
-      "updatedAt": "2026-12-28T05:49:54.961Z",
+      "updatedAt": "2026-12-28T05:51:43.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261228-134953.png"
       }
     },
