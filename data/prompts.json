@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20261228-130609-my6te1zq2o5b",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月28日 13:06",
-      "category": "未分类",
+      "status": "published",
+      "title": "黑蕾丝长裙 · 暖灯客厅里的回眸",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "黑蕾丝",
+        "室内写真",
+        "暖光",
+        "盘发"
       ],
-      "description": "",
+      "description": "黑色蕾丝长袖与暖黄台灯形成一暗一暖的对比，半透蕾丝的纹理在侧光下层次分明；一手轻扶发髻、回眸浅笑的姿态让画面兼具优雅与松弛的居家氛围，背景的白玫瑰与沙发虚化成柔和的生活气息。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实室内人像摄影，7:12竖幅半身构图，一位成年东亚女性站在温馨的客厅里，身体微侧、回眸看向镜头，一只手轻轻扶着发髻，另一只手自然垂落：乌黑长发松松挽成蓬松盘发，几缕碎发垂在额前和颈侧；清透精致的妆容，眉眼柔和，红润唇色，微微露齿浅笑，肌肤白皙细腻带自然光泽；身穿黑色长袖连衣裙，圆领设计，袖子与肩部为半透明黑色蕾丝，蕾丝花纹细腻繁复、透出肌肤，裙身为不透光的黑色面料、贴合身形曲线；背景是暖色调的现代客厅，米色布艺沙发、亮着暖黄光的台灯、玻璃花瓶里插着白玫瑰与满天星、绿植和墙面装饰画，右侧窗边透入傍晚的微蓝天光；暖黄室内灯光与窗边冷光交织，浅景深背景虚化，蕾丝纹理、发丝与肌肤质感细节清晰，氛围优雅松弛，无文字、无水印。",
+        "en": "Photorealistic indoor portrait photography, 7:12 vertical half-body composition, an adult East Asian woman standing in a cozy living room, body slightly turned, glancing back at the camera with one hand gently touching her hair bun and the other arm relaxed at her side: long black hair loosely gathered into a voluminous updo with a few loose strands framing her forehead and neck; clean refined makeup, soft brows and eyes, rosy red lips, a gentle smile showing her teeth, fair smooth skin with a natural glow; wearing a black long-sleeve dress with a round neckline, sheer black lace sleeves and shoulders with intricate floral lace patterns revealing the skin beneath, opaque black bodice hugging her figure; background is a warm-toned modern living room with a beige fabric sofa, a table lamp glowing warm yellow, white roses and baby's breath in a glass vase, a green plant and framed wall art, dusky blue evening light coming through the window on the right; warm interior lamplight blending with cool window light, shallow depth of field with softly blurred background, crisp detail in lace texture, hair strands and skin, elegant relaxed atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, plastic skin, overexposed, harsh flash, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "7:12",
+          "style": "写实室内人像摄影"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月28日 13:06",
+        "alt": "黑蕾丝长裙 · 暖灯客厅里的回眸",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-28T05:06:11.222Z",
-      "updatedAt": "2026-12-28T05:06:11.222Z",
+      "updatedAt": "2026-12-28T05:40:42.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261228-130609.png"
       }
     },
