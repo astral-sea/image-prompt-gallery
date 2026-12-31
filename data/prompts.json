@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20261231-200839-mybisxk5oz31",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月31日 20:08",
-      "category": "未分类",
+      "status": "published",
+      "title": "蓝电猫耳 · 暗夜雷光中的低眸",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "猫耳",
+        "蓝色闪电",
+        "暗黑奇幻",
+        "半写实3D"
       ],
-      "description": "",
+      "description": "纯黑背景把全部注意力压到人物与蓝色电弧上，电光沿手臂、锁骨与发丝游走，既是光源也是纹路；猫耳、流苏耳坠与深色金属藤蔓臂饰在冷蓝调里叠出层层质感，低眸垂首让强烈的雷光反而显得安静克制。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实3D奇幻人像，9:16竖幅近景大半身构图，镜头略带俯角，一位成年女性居中、双臂向镜头前方伸展并在画面下缘虚化，头微微低下、双眼轻闭，神情安静沉浸：深海蓝色及腰长发带齐刘海，发丝被无形气流扬起、细腻分明，头顶一对深蓝色猫耳、内侧为浅灰白色绒毛；精致清透妆容，长睫毛，淡粉唇色，肌肤白皙细腻；额前垂一条黑色细链额饰、中央缀水滴形吊坠，发侧别银黑色金属藤蔓发饰并垂落细链，耳戴银饰与深蓝流苏长耳坠；身穿深蓝黑色露肩礼服，领口深V，肩臂缠绕银黑色金属藤蔓造型臂饰，外罩半透明灰色薄纱宽袖、层层飘动；纯黑背景中遍布明亮的电蓝色闪电电弧，电光在她锁骨、胸前、手臂与薄纱上蜿蜒游走并照亮发丝边缘，空气中漂浮细小蓝色光点；整体深蓝与电蓝冷色调，强对比暗调布光，浅景深，毛发、金属、薄纱与电弧细节清晰，氛围神秘华丽，无文字、无水印。",
+        "en": "Semi-realistic 3D fantasy portrait, 9:16 vertical close-up three-quarter composition from a slightly high angle, an adult woman centered with both arms reaching toward the camera and blurring at the bottom edge of the frame, head bowed gently, eyes softly closed, serene and absorbed: waist-length deep ocean-blue hair with straight bangs, fine strands lifted by an unseen current, a pair of deep blue cat ears on top of her head with pale grey-white fur inside; refined luminous makeup, long lashes, soft pink lips, fair delicate skin; a thin black chain circlet across her forehead with a teardrop pendant at the center, silver-black metal vine hair ornaments with fine dangling chains, long earrings of silver filigree and deep blue tassels; wearing a deep blue-black off-shoulder gown with a plunging neckline, silver-black metal vine arm ornaments coiling around her shoulders and arms, layered translucent grey gauze wide sleeves billowing outward; a pure black background filled with bright electric-blue lightning arcs that crawl across her collarbones, chest, arms and gauze, rimming her hair with light, tiny blue sparks floating in the air; deep blue and electric blue palette, dramatic low-key lighting with strong contrast, shallow depth of field, crisp detail in fur, metal, sheer fabric and lightning, mysterious and opulent atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, bright background, warm colors, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实3D暗黑奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月31日 20:08",
+        "alt": "蓝电猫耳 · 暗夜雷光中的低眸",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,35 +50,41 @@
         "license": ""
       },
       "createdAt": "2026-12-31T12:08:40.421Z",
-      "updatedAt": "2026-12-31T12:08:40.421Z",
+      "updatedAt": "2026-12-31T12:17:24.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261231-200839.png"
       }
     },
     {
       "id": "pending-pasted-20261231-200624-mybiq1r3ishl",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月31日 20:06",
-      "category": "未分类",
+      "status": "published",
+      "title": "银铠悬浮 · 黑雾中的液态金属之躯",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "银发",
+        "液态金属",
+        "悬浮",
+        "暗黑科幻"
       ],
-      "description": "",
+      "description": "人物以对角线横贯画面、如失重般悬浮在黑雾里，镂空银色金属铠甲与裸露肌肤交替出现，冷硬与柔软互相衬托；左上方的柔光只勾出脸与肩的轮廓，其余沉入黑暗，留白本身成了构图的一部分。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实3D科幻人像，16:9横幅全身构图，一位成年女性以对角线姿态悬浮在纯黑雾气背景中，身体从左上向右下舒展、如失重漂浮，头微微后仰、双眼轻闭，一条手臂自然垂落，另一侧手臂隐入暗处，双腿交叠微曲：银白色齐肩短发，细碎发梢带湿润光泽；精致清透妆容，长睫毛，眼影带淡淡粉色，唇色柔润，肌肤白皙细腻带柔光；全身覆盖镂空的银色液态金属铠甲——有机藤蔓与熔融金属交织的流线造型从颈部、肩臂、躯干一路缠绕到大腿与小腿，金属片之间露出大片肌肤，表面高光锐利、反射冷银色光泽，局部带细密镂空网纹；背景为纯黑，人物身下与周围弥漫淡淡的灰色烟雾，左上方一束柔和的冷白光洒在她的脸与肩上、形成体积光晕，其余部分渐隐入黑暗；整体黑、银、白冷色调，暗调布光，金属反光与肌肤柔光形成强烈质感对比，细节精致，氛围静谧而未来感十足，无文字、无水印。",
+        "en": "Semi-realistic 3D sci-fi portrait, 16:9 horizontal full-body composition, an adult woman floating diagonally across a pure black misty background, her body extended from upper left to lower right as if weightless, head tilted back gently, eyes softly closed, one arm hanging relaxed, the other fading into shadow, legs crossed and slightly bent: silver-white chin-length short hair with fine, slightly damp-looking tips; refined luminous makeup, long lashes, a hint of pink eyeshadow, soft glossy lips, fair delicate skin with a gentle glow; her body covered in openwork silver liquid-metal armor, organic vine-like molten metal streamlines coiling from her neck, shoulders and arms across her torso down to her thighs and calves, wide areas of skin revealed between the metal pieces, sharp specular highlights reflecting cool silver light, fine perforated mesh textures in places; pure black background with faint grey smoke drifting beneath and around her, a soft beam of cool white light from the upper left falling on her face and shoulder in a volumetric glow while the rest dissolves into darkness; black, silver and white palette, low-key lighting, strong material contrast between reflective metal and soft skin, exquisite detail, serene futuristic atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, dull metal, bright background, warm colors, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实3D科幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月31日 20:06",
+        "alt": "银铠悬浮 · 黑雾中的液态金属之躯",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -85,35 +98,41 @@
         "license": ""
       },
       "createdAt": "2026-12-31T12:06:25.887Z",
-      "updatedAt": "2026-12-31T12:06:25.887Z",
+      "updatedAt": "2026-12-31T12:17:24.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261231-200624.png"
       }
     },
     {
       "id": "pending-pasted-20261231-200428-mybink7orqbr",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月31日 20:04",
-      "category": "未分类",
+      "status": "published",
+      "title": "粉发液态金属 · 朦胧海报人像",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "粉发",
+        "液态金属",
+        "概念海报",
+        "梦核"
       ],
-      "description": "",
+      "description": "粉色短发与镜面液态金属衣身一柔一冷，浅粉虚化背景把人物托得通透；左侧留白排入中英文标题与参数小字，海报感来自克制的版式而非装饰，金属高光里还映着淡淡粉色，与发色悄悄呼应。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实3D概念海报人像，9:16竖幅大半身构图，人物位于画面右侧、身体侧向镜头、回头望向观者，左侧留出大面积浅色留白排版文字：一位成年女性，浅粉色齐肩短发带空气刘海，发丝被微风吹起、细腻蓬松；精致清透妆容，灰蓝色眼眸、长睫毛，脸颊淡淡粉晕，粉润唇色微张，肌肤白皙细腻带柔光；耳部佩戴银色液态金属造型耳饰、与颈部金属结构连成一体；身穿镜面液态金属高领无袖衣身，熔融金属如流体般贴合身体曲线、形成有机镂空与流线褶皱，表面反射银白与淡淡粉色高光，肩部与腰侧露出肌肤；背景为浅粉白色虚化空间，隐约透出粉色花影与柔和光斑，整体高调明亮、朦胧梦幻；左侧留白处排版海报文字：上方大号中文标题「空山基」与英文「KUSAMA SHINJI」，其下小字「LIQUID DREAMS / CONCEPT POSTER」「MMXXV / STUDIO FUTURE PAST」，左下角方框内「FILM STILL / 35MM // 85MM 1.8」，底部「CHINESE DREAMCORE / 朦胧之美」；柔和漫射光，浅景深，发丝、肌肤与金属反光细节清晰，粉白银配色，无水印。",
+        "en": "Semi-realistic 3D concept-poster portrait, 9:16 vertical three-quarter composition, the subject on the right side of the frame, body turned sideways as she looks back at the viewer, generous pale negative space on the left reserved for poster typography: an adult woman with pale pink shoulder-length short hair and wispy bangs, fine voluminous strands lifted by a gentle breeze; refined luminous makeup, grey-blue eyes with long lashes, a soft pink blush, rosy lips slightly parted, fair delicate skin with a gentle glow; a silver liquid-metal ear ornament merging seamlessly into the metal structure around her neck; wearing a mirror-finish liquid-metal high-neck sleeveless bodysuit, molten metal flowing over her curves in organic cut-outs and streamlined folds, reflecting silver-white and faint pink highlights, skin revealed at the shoulder and waist; background is a pale pink-white blurred space with faint pink blossom shadows and soft bokeh, bright high-key and dreamily hazy; poster text set in the left negative space: a large Chinese title \"空山基\" with \"KUSAMA SHINJI\" beneath it at the top, smaller lines \"LIQUID DREAMS / CONCEPT POSTER\" and \"MMXXV / STUDIO FUTURE PAST\", a boxed \"FILM STILL / 35MM // 85MM 1.8\" at the lower left, and \"CHINESE DREAMCORE / 朦胧之美\" at the bottom; soft diffused light, shallow depth of field, crisp detail in hair, skin and metal reflections, pink, white and silver palette, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, dull metal, dark background, harsh shadows, cluttered layout, garbled text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实3D概念海报人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月31日 20:04",
+        "alt": "粉发液态金属 · 朦胧海报人像",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -127,35 +146,41 @@
         "license": ""
       },
       "createdAt": "2026-12-31T12:04:29.844Z",
-      "updatedAt": "2026-12-31T12:04:29.844Z",
+      "updatedAt": "2026-12-31T12:17:24.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261231-200428.png"
       }
     },
     {
       "id": "pending-pasted-20261231-200227-mybikz1x05nk",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月31日 20:02",
-      "category": "未分类",
+      "status": "published",
+      "title": "红纱花海 · 珍珠流苏古风人像",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "红纱",
+        "花海",
+        "珍珠流苏"
       ],
-      "description": "",
+      "description": "前景虚化的粉色格桑花把人物层层框住，红纱与花色同属暖粉色系却靠明度拉开层次；珍珠流苏从发髻垂到胸前，与多层细链项链一起把视线引向面部，逆光在发丝和纱袖边缘镀上一层金边。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实古风人像摄影，9:16竖幅大半身构图，一位成年东亚女性置身粉色花海中央，身体微侧，一只手轻抬至脸颊旁、指尖优雅微曲，目光柔和地看向镜头，几缕发丝被风吹过面颊：乌黑长发挽成蓬松发髻、余发垂落肩前，发间别粉色花朵与珍珠银饰发簪，垂落长长的珍珠银链流苏；精致清透妆容，眉眼含情、长睫毛，脸颊淡淡腮红，红润唇色，肌肤白皙细腻带柔光；耳戴珍珠流苏耳坠，颈间叠戴多层细银链与珍珠项链、长链垂至胸前；身穿红色半透明薄纱露肩长裙，纱质宽袖层层堆叠、轻盈飘逸，透出柔和的红色渐变；四周开满粉色格桑花，前景花朵大面积虚化形成天然画框，背景花海在暖阳下化作粉金色光斑；左上方暖金色阳光斜射、逆光勾勒发丝与纱袖边缘，整体暖粉与正红色调，浅景深，珍珠、薄纱、花瓣与发丝细节清晰，氛围浪漫唯美，无文字、无水印。",
+        "en": "Semi-realistic classical Chinese-style portrait photography, 9:16 vertical three-quarter composition, an adult East Asian woman amid a sea of pink cosmos flowers, body turned slightly, one hand raised gracefully beside her cheek with elegantly curved fingers, gazing softly into the lens, a few strands of hair blown across her face by the breeze: jet-black hair gathered into a voluminous updo with the rest falling over her shoulders, pink blossoms and pearl-and-silver hairpins tucked into her hair, long pearl and silver chain tassels dangling down; refined luminous makeup, expressive eyes with long lashes, a soft blush, rich red lips, fair delicate skin with a gentle glow; pearl tassel earrings, layered fine silver chains and pearl necklaces with long strands falling to her chest; wearing a red translucent gauze off-shoulder gown with layered billowing sheer wide sleeves in soft red gradients; pink cosmos flowers blooming all around her, large out-of-focus blossoms in the foreground forming a natural frame, the flower field behind dissolving into pink-gold bokeh under warm sunlight; warm golden sunlight slanting in from the upper left, backlight rimming her hair and gauze sleeves, warm pink and true-red palette, shallow depth of field, crisp detail in pearls, sheer fabric, petals and hair strands, romantic dreamy atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, heavy makeup, cold tones, cluttered background, modern clothing, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实古风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月31日 20:02",
+        "alt": "红纱花海 · 珍珠流苏古风人像",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -169,9 +194,8 @@
         "license": ""
       },
       "createdAt": "2026-12-31T12:02:29.109Z",
-      "updatedAt": "2026-12-31T12:02:29.109Z",
+      "updatedAt": "2026-12-31T12:17:24.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261231-200227.png"
       }
     },
