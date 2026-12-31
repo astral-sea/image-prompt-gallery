@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20261231-193312-mybhjdavw1xh",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月31日 19:33",
-      "category": "未分类",
+      "status": "published",
+      "title": "鹿角花冠 · 月夜湖畔的银纱凝望",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "月夜",
+        "鹿角花冠",
+        "银纱"
       ],
-      "description": "",
+      "description": "前景白花与右上角满月形成对角呼应，把人物框在月夜湖景中央；银色鹿角花冠、珍珠流苏与裙摆上的银鹿满月刺绣上下贯通同一意象，深蓝裙身压住大面积银纱的轻透，冷调月光下只留远处楼阁的几点暖灯作平衡。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实国风3D人像插画，9:16竖幅大半身构图，人物居中偏左、坐在湖畔微微侧身，双手交叠轻托下颌，头微倾、目光柔和地看向镜头：一位成年东亚女性，乌黑长发高高挽成蓬松发髻、余发垂落肩前，额前几缕碎发；精致清透妆容，灰蓝色眼眸、长睫毛，脸颊淡淡腮红，粉润唇色微抿，肌肤白皙细腻带月光柔光；头戴银色鹿角造型花冠，缀满立体白花与细枝，额前垂一串珍珠额饰，两侧垂落长长的珍珠银链流苏，耳戴珍珠流苏耳坠；身穿银灰色半透明纱质露肩长裙，薄纱宽袖层层垂落、绣有立体白花与银线藤蔓，腰间垂珍珠长流苏，下身为深藏蓝色裙摆，银线刺绣一只立在枝桠间的银鹿与一轮满月；前景左右下角虚化着盛开的白梅花枝形成天然画框，背景是月夜山水：右上角一轮明亮的满月高悬深蓝夜空，远山云雾缭绕，右侧瀑布倾入平静湖面、月光在水面拉出粼粼光带，左侧远处一座亮着暖黄灯火的中式楼阁；整体冷蓝银灰色调，月光为冷色主光勾勒发丝与纱袖边缘，浅景深，珍珠、刺绣、薄纱与花瓣细节清晰，氛围清冷梦幻，无文字、无水印。",
+        "en": "Semi-realistic Chinese-style 3D portrait illustration, 9:16 vertical three-quarter composition, the subject seated by a lakeshore slightly left of center, body turned at a gentle angle, both hands clasped beneath her chin, head tilted softly, gazing tenderly into the lens: an adult East Asian woman with jet-black hair gathered into a voluminous high updo, the rest falling over her shoulders, a few loose strands across her forehead; refined luminous makeup, grey-blue eyes with long lashes, a faint blush on her cheeks, soft pink lips gently closed, fair delicate skin lit by moonlight; wearing a silver antler-shaped floral crown adorned with three-dimensional white blossoms and fine branches, a strand of pearls dangling on her forehead, long pearl-and-silver chain tassels falling on both sides, pearl tassel earrings; a silver-grey translucent gauze off-shoulder gown with layered sheer wide sleeves embroidered with dimensional white flowers and silver vines, a long pearl tassel at her waist, and a deep navy skirt embroidered in silver thread with a deer standing among branches above a full moon; out-of-focus white plum blossom branches in the lower foreground corners form a natural frame, background is a moonlit landscape: a bright full moon high in the deep blue night sky at the upper right, misty distant mountains, a waterfall pouring into a calm lake on the right with moonlight glittering in a shimmering path across the water, a traditional Chinese pavilion glowing with warm lamplight in the far left distance; overall cool blue and silver-grey palette, cool moonlight as the key light rimming her hair and gauze sleeves, shallow depth of field, crisp detail in pearls, embroidery, sheer fabric and petals, serene dreamlike atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, heavy makeup, harsh flash, warm daylight, cluttered background, modern clothing, flat illustration, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实国风3D人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月31日 19:33",
+        "alt": "鹿角花冠 · 月夜湖畔的银纱凝望",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-31T11:33:14.647Z",
-      "updatedAt": "2026-12-31T11:33:14.647Z",
+      "updatedAt": "2026-12-31T11:55:45.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20261231-193312.png"
       }
     },
