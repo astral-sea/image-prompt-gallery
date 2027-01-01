@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20270101-161333-mycpz9nvyxfc",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:17",
-      "category": "未分类",
+      "status": "published",
+      "title": "发化星龙 · 紫袍少女与银河长发",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "星龙",
+        "紫色长袍",
+        "星尘",
+        "奇幻"
       ],
-      "description": "",
+      "description": "长发在身后汇聚成一条星尘构成的龙形，人物与龙共用同一片紫色星河；金线刺绣的深紫长袍把星光收束回人间，想象力极强。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实奇幻人像，9:16竖幅大半身，一位成年东亚女性侧身回眸，乌黑长发被风吹散、发丝间闪烁星尘，淡妆、自然唇色、肌肤白皙，神情清冷；身穿深紫色长袍，金色藤蔓刺绣沿肩臂蔓延，衣料如星云般流动带细碎星光；她身后的长发与雾气汇聚成一条由紫色星尘与银河构成的东方龙，龙首低垂、龙身盘绕成S形，鳞片与鬃毛皆为发光星点；背景为明亮的米白金色雾光，白色花瓣飘落，整体紫金配色，油画质感，氛围空灵梦幻，无文字、无水印。",
+        "en": "Semi-realistic fantasy portrait, 9:16 vertical three-quarter view, an adult East Asian woman turning to look back, long black hair blown loose with stardust sparkling between the strands, light makeup, natural lips, luminous fair skin, cool serene expression; wearing a deep purple robe with gold vine embroidery spreading over her shoulders and arms, fabric flowing like a nebula with fine starlight; behind her, her hair and mist gather into an eastern dragon formed of violet stardust and galaxy light, its head lowered and body coiling in an S-curve, scales and mane made of glowing star points; bright creamy gold misty light behind her, white petals falling, violet-and-gold palette, painterly texture, ethereal dreamy atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实奇幻星龙人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:17",
+        "alt": "发化星龙 · 紫袍少女与银河长发",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:17:19.531Z",
-      "updatedAt": "2027-01-01T08:17:19.531Z",
+      "updatedAt": "2027-01-01T08:19:23.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-161333.png"
       }
     },
