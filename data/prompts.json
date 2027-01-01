@@ -52,26 +52,33 @@
     {
       "id": "pending-pasted-20270101-161149-mycpt4vf195l",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:12",
-      "category": "未分类",
+      "status": "published",
+      "title": "花丛蕾丝纱 · 湿发新娘的凝望",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "蕾丝头纱",
+        "花丛",
+        "湿发",
+        "电影感写真"
       ],
-      "description": "",
+      "description": "前景虚化的白花把人物框在花丛深处，湿发与脸颊细痕打破了新娘造型的完美感，故事性一下就出来了；逆光在头纱边缘镀了一层金。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实电影感人像写真，16:9横幅，一位成年东亚女性置身盛开的白色花丛之中，身体微倾、抬头望向画面左上方，乌黑湿发长卷披散，头披白色蕾丝头纱，清透妆容、眼眶微红、脸颊带一道细小红痕，淡粉唇色、肌肤白皙，神情忧伤而倔强；身穿象牙白蕾丝露肩礼服，层叠蕾丝荷叶边，手捧一束白色小花贴在胸前；右上方阳光穿透花枝形成温暖逆光与光晕，前景白花虚化成柔和光斑，背景岩石与花枝朦胧，整体奶白暖金配色，浅景深，胶片质感，无文字、无水印。",
+        "en": "Realistic cinematic portrait photography, 16:9 horizontal, an adult East Asian woman amid blooming white flowers, leaning slightly and gazing up toward the upper left, long wet black curls falling loose, a white lace veil over her head, sheer makeup, slightly reddened eyes, a fine red scratch on her cheek, soft pink lips, fair skin, a sorrowful yet defiant expression; wearing an ivory lace off-shoulder gown with layered lace ruffles, holding a small bouquet of white flowers against her chest; warm backlight and halo streaming through branches from the upper right, foreground white blossoms blurred into soft bokeh, rocks and branches hazy behind her, creamy white and warm gold palette, shallow depth of field, film texture, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "写实电影感花丛人像写真"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:12",
+        "alt": "花丛蕾丝纱 · 湿发新娘的凝望",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -85,35 +92,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:12:33.387Z",
-      "updatedAt": "2027-01-01T08:12:33.387Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-161149.png"
       }
     },
     {
       "id": "pending-pasted-20270101-161047-mycprtvd11nq",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:11",
-      "category": "未分类",
+      "status": "published",
+      "title": "云端仰首 · 金饰与红瓣的东方女神",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "东方女神",
+        "金饰",
+        "云雾",
+        "红瓣"
       ],
-      "description": "",
+      "description": "低机位仰拍让人物如自云海升起，左侧暖橙云团与右侧冷白雾气形成冷暖对撞，零星红瓣是画面唯一的饱和色，点睛克制。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实东方神话人像，16:9横幅，低机位仰拍近景，一位成年东亚女性微微仰首、双眼半阖，神情宁静出尘，乌黑长发盘起，头戴精致金色枝蔓头冠与垂链耳饰，淡妆、自然唇色、肌肤莹润，颈部被柔光照亮；身穿白色半透明纱质华服，金色刺绣与链饰沿领口胸前蔓延，衣纹如云雾流动；周身环绕翻涌的云雾，左侧为暖橙金色云团、右侧为冷白蓝色雾气，星尘光点闪烁，几片红色花瓣在空中飘散，整体冷暖对撞配色，油画质感，氛围神圣空灵，无文字、无水印。",
+        "en": "Semi-realistic oriental mythology portrait, 16:9 horizontal, low-angle close-up, an adult East Asian woman tilting her head slightly upward with half-closed eyes, serene otherworldly expression, black hair pinned up, an exquisite gold vine crown with hanging chain earrings, light makeup, natural lips, luminous skin, her neck lit by soft light; wearing a white translucent gauze robe with gold embroidery and chain ornaments spreading across the collar and chest, drapery flowing like mist; swirling clouds surrounding her, warm orange-gold clouds on the left and cool white-blue mist on the right, sparkling stardust, a few red petals drifting in the air, warm-versus-cool palette, painterly texture, sacred ethereal atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实东方神话人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:11",
+        "alt": "云端仰首 · 金饰与红瓣的东方女神",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -127,35 +140,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:11:32.473Z",
-      "updatedAt": "2027-01-01T08:11:32.473Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-161047.png"
       }
     },
     {
       "id": "pending-pasted-20270101-160948-mycppna4y8vf",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:09",
-      "category": "未分类",
+      "status": "published",
+      "title": "黑金面纱 · 暗夜中斜倚的女王",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "黑金配色",
+        "面纱",
+        "暗黑华丽",
+        "油画感"
       ],
-      "description": "",
+      "description": "黑纱、金链与墨色背景几乎融为一体，只有肌肤与金色刺绣被光托出；面纱上的金链横过鼻梁，是全图最锋利的记忆点。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实暗黑华丽人像，16:9横幅，一位成年女性斜倚在层叠的黑色薄纱之中，乌黑长发如墨浪铺展，头戴金色宝石额饰与垂链，一层缀金链的半透明黑纱半遮面庞，红棕眼妆、淡红唇色、肌肤白皙，眼神慵懒望向镜头；身穿黑色半透明纱质礼服，金色刺绣藤蔓纹样沿胸口、袖口与裙身蔓延，露肩设计，纱裙层层堆叠带金色光泽；背景为深灰黑色水墨烟雾质感，右侧透出一抹暖金色光晕，整体黑金配色，油画般厚重笔触与柔光，氛围神秘奢华，无文字、无水印。",
+        "en": "Semi-realistic dark glamorous portrait, 16:9 horizontal, an adult woman reclining amid layered black gauze, long black hair spreading like ink waves, a gold jeweled forehead ornament with hanging chains, a translucent black veil edged with gold chains half-covering her face, reddish-brown eye makeup, soft red lips, fair skin, languid gaze toward the camera; wearing a black translucent gauze gown with gold embroidered vine patterns spreading across the bodice, sleeves and skirt, off-shoulder design, layered gauze skirts with a golden sheen; a dark grey-black ink-wash smoky background with a warm golden glow breaking through on the right, black-and-gold palette, painterly heavy brushwork and soft light, mysterious luxurious atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实暗黑华丽油画人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:09",
+        "alt": "黑金面纱 · 暗夜中斜倚的女王",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -169,35 +188,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:09:50.619Z",
-      "updatedAt": "2027-01-01T08:09:50.619Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-160948.png"
       }
     },
     {
       "id": "pending-pasted-20270101-160213-mycpfvb8x4bc",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:02",
-      "category": "未分类",
+      "status": "published",
+      "title": "樱下透明伞 · 春日逆光人像",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "樱花",
+        "透明伞",
+        "春日",
+        "逆光写真"
       ],
-      "description": "",
+      "description": "左侧大面积逆光留白与右侧樱花形成呼吸感，透明伞既是道具又柔化了花枝；飘落花瓣分布在前景虚焦中，层次非常通透。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实春日人像写真，16:9横幅，一位成年东亚女性站在盛开的粉色樱花树下偏右位置，手撑一把透明雨伞，乌黑长发微湿披散、几缕发丝拂过脸庞，清透淡妆、自然粉唇、肌肤白皙，眼神柔和望向镜头；身穿浅粉白色半透明纱质上衣，质地轻盈；左上方阳光穿透花枝形成明亮逆光与光束，粉色花瓣在空中飘落、前景虚化成柔和光斑，背景樱花层层虚化，整体粉白配色明亮梦幻，浅景深，皮肤与发丝细节真实，无文字、无水印。",
+        "en": "Realistic spring portrait photography, 16:9 horizontal, an adult East Asian woman standing right of center beneath blooming pink cherry blossoms, holding a transparent umbrella, long black slightly damp hair falling loose with strands across her face, sheer natural makeup, natural pink lips, fair skin, soft gaze toward the camera; wearing a pale pink-white translucent gauze top with a light airy texture; bright backlight and sunbeams streaming through the branches from the upper left, pink petals falling through the air and blurring into soft foreground bokeh, layers of out-of-focus blossoms behind her, bright dreamy pink-and-white palette, shallow depth of field, realistic skin and hair detail, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "写实春日樱花人像写真"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:02",
+        "alt": "樱下透明伞 · 春日逆光人像",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -211,35 +236,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:02:14.468Z",
-      "updatedAt": "2027-01-01T08:02:14.468Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-160213.png"
       }
     },
     {
       "id": "pending-pasted-20270101-155712-mycp9flf1bqa",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:57",
-      "category": "未分类",
+      "status": "published",
+      "title": "白金圣甲 · 蓝眸银发的未来女神",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "机甲",
+        "白金配色",
+        "银发蓝眸",
+        "高定感"
       ],
-      "description": "",
+      "description": "近乎纯白的背景让浅灰蓝甲面与金色镶边成为唯一色彩事件，钻石节点沿金线分布，像高定珠宝与机甲的结合，干净而贵气。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实未来机甲人像，9:16竖幅大半身，一位成年女性侧身回眸，银灰色长发带蓝紫挑染随风轻扬，金色几何发饰点缀发间，湛蓝眼眸、长睫毛、淡粉唇色、肌肤白皙透亮；身穿浅灰蓝光泽感贴身机甲礼服，金色镂空框架沿肩臂、躯干与腰胯勾勒线条，框架节点镶嵌钻石与水晶，臂甲带圆形金色核心装置，裙摆为半透明浅蓝甲片层叠，腿部金色绑带镶钻；纯净的白色影棚背景带柔和光晕，漫射柔光，甲面高光细腻，整体白金配色圣洁高贵，无文字、无水印。",
+        "en": "Semi-realistic futuristic mecha portrait, 9:16 vertical three-quarter view, an adult woman turning to look back over her shoulder, long silver-grey hair with blue-violet streaks drifting in the wind, gold geometric hair ornaments, vivid blue eyes, long lashes, soft pink lips, luminous fair skin; wearing a pale grey-blue glossy fitted mecha gown, gold openwork framework tracing her shoulders, arms, torso and hips, diamonds and crystals set at the frame nodes, a circular gold core device on her arm armor, layered translucent pale-blue skirt plates, diamond-studded gold leg straps; clean white studio background with a soft halo, diffused soft light, delicate highlights on the armor, holy and luxurious white-and-gold palette, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实白金机甲人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:57",
+        "alt": "白金圣甲 · 蓝眸银发的未来女神",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -253,35 +284,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:57:14.163Z",
-      "updatedAt": "2027-01-01T07:57:14.163Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-155712.png"
       }
     },
     {
       "id": "pending-pasted-20270101-155443-mycp7391r086",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:55",
-      "category": "未分类",
+      "status": "published",
+      "title": "星紫蝶翼 · 夜花园中的精灵回眸",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "精灵",
+        "蝶翼",
+        "紫色梦幻",
+        "奇幻"
       ],
-      "description": "",
+      "description": "巨大的虹彩蝶翼占据右半画面，与左侧回眸的面孔形成平衡；银紫渐变卷发、紫色眼眸与星点花园共用同一色域，梦幻感浑然一体。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实奇幻精灵人像，16:9横幅近景，一位成年女性精灵侧身回眸望向镜头，尖耳朵，银白至薰衣草紫渐变的蓬松卷发随风飘散，紫色眼眸、长睫毛、淡粉唇色、肌肤莹润透亮；背生一对巨大的半透明蝴蝶翅膀，翼膜折射蓝紫粉虹彩光泽、布满细密脉络与星尘光点，翼缘垂挂银链与流苏吊坠；身穿深蓝紫色镂空链饰礼服，细链与蕾丝蝶形装饰缠绕肩背，露出光洁后背；背景为深邃夜色花园，紫色花朵与蓝色光斑虚化，粉色花瓣飘落，整体蓝紫梦幻配色，柔光勾勒发丝与翼缘，细节精致，无文字、无水印。",
+        "en": "Semi-realistic fantasy elf portrait, 16:9 horizontal close-up, an adult female elf turning her head over her shoulder toward the camera, pointed ears, voluminous curly hair fading from silver-white to lavender purple blowing in the wind, violet eyes, long lashes, soft pink lips, luminous skin; a pair of huge translucent butterfly wings on her back, membranes refracting blue-violet-pink iridescence with fine veins and stardust sparkles, silver chains and tassel pendants hanging from the wing edges; wearing a deep blue-violet openwork chain gown, fine chains and lace butterfly ornaments winding over her shoulders and bare back; a deep night garden behind her, purple flowers and blue bokeh blurred, pink petals drifting, dreamy blue-violet palette, soft light tracing her hair and wing edges, exquisite detail, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实奇幻精灵人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:55",
+        "alt": "星紫蝶翼 · 夜花园中的精灵回眸",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -295,35 +332,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:55:24.853Z",
-      "updatedAt": "2027-01-01T07:55:24.853Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-155443.png"
       }
     },
     {
       "id": "pending-pasted-20270101-155350-mycp547k05az",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:53",
-      "category": "未分类",
+      "status": "published",
+      "title": "银甲执刀 · 赤红背景的机甲女武士",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "机甲",
+        "银发",
+        "武士刀",
+        "红黑配色"
       ],
-      "description": "",
+      "description": "纯赤红背景把银色镜面铠甲的反光推到极致，斜贯画面的长刀与飞扬银发形成两条对角线，胸口红色三角核心与背景呼应，视觉冲击极强。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实科幻机甲全身人像，9:16竖幅，低机位仰拍，一位成年女性银色长发在风中飞扬，侧身站立俯视镜头，神情冷艳自信，精致妆容、淡红唇色、白皙肌肤；身穿镜面抛光银色机甲铠甲，覆盖肩臂、躯干与双腿，甲片线条流畅贴合身形，缝隙透出红色发光纹路，胸口嵌红色发光三角核心，腰侧垂落半透明暗红裙摆，脚踩银色高跟机甲战靴；右手握一柄修长武士刀，刀身斜贯画面至右下角，刀柄黑色缠绳、护手精雕带红宝石；纯正深红色无缝背景，影棚戏剧光，金属高光与反射清晰锐利，细微尘粒漂浮，无文字、无水印。",
+        "en": "Semi-realistic sci-fi mecha full-body portrait, 9:16 vertical, low-angle shot, an adult woman with long silver hair streaming in the wind, standing sideways and looking down at the camera with a cool confident expression, refined makeup, soft red lips, fair skin; wearing mirror-polished silver mecha armor covering her shoulders, arms, torso and legs, sleek plates hugging her silhouette, glowing red lines in the seams, a glowing red triangular core on her chest, translucent dark-red skirt panels at her waist, silver high-heeled armored boots; her right hand gripping a long katana whose blade cuts diagonally across the frame to the lower right, black cord-wrapped hilt, ornate guard with a red gem; seamless deep-red studio background, dramatic studio lighting, crisp metallic highlights and reflections, faint dust particles, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实科幻机甲全身人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:53",
+        "alt": "银甲执刀 · 赤红背景的机甲女武士",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -337,9 +380,8 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:53:52.784Z",
-      "updatedAt": "2027-01-01T07:53:52.784Z",
+      "updatedAt": "2027-01-01T08:17:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-155350.png"
       }
     },
