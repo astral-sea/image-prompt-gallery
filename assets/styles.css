@@ -200,3 +200,12 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
   .intro{padding:28px 24px}
   .header-inner{min-height:72px}
 }
+
+/* 详情竖图完整展示 + 工具条不遮挡（2027-01-01 验证修复） */
+.toolbar{position:static;backdrop-filter:none}
+.detail-layout{align-items:stretch}
+.detail-media{display:grid;place-items:center;align-content:center;overflow:hidden}
+.detail-media img,.detail-media video{width:auto;max-width:100%;height:auto;max-height:calc(92vh - 50px);object-fit:contain;margin:auto}
+@media (max-width:720px){
+  .detail-media img,.detail-media video{max-height:52vh}
+}
