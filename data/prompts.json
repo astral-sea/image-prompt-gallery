@@ -8,6 +8,48 @@
   ],
   "items": [
     {
+      "id": "pending-pasted-20270101-153600-mycoi65i8fmk",
+      "type": "image",
+      "status": "draft",
+      "title": "待解析图片 · 1月1日 15:36",
+      "category": "未分类",
+      "tags": [
+        "待解析"
+      ],
+      "description": "",
+      "prompt": {
+        "primary": "（待 Muse 解析图片后生成）",
+        "en": "",
+        "negative": ""
+      },
+      "generation": {
+        "model": "",
+        "params": {},
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "待解析图片 · 1月1日 15:36",
+        "poster": "",
+        "durationSec": null,
+        "mime": "image/webp",
+        "width": 1008,
+        "height": 1792,
+        "src": "assets/uploads/pending-pasted-20270101-153600-mycoi65i8fmk.webp"
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2027-01-01T07:36:02.213Z",
+      "updatedAt": "2027-01-01T07:36:02.213Z",
+      "extra": {
+        "pendingAnalysis": true,
+        "originalFilename": "pasted-20270101-153600.png"
+      }
+    },
+    {
       "id": "pending-pasted-20270101-153126-mycocavm0r0v",
       "type": "image",
       "status": "draft",
