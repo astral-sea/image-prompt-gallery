@@ -209,3 +209,20 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
 @media (max-width:720px){
   .detail-media img,.detail-media video{max-height:52vh}
 }
+
+/* 瀑布流列表 + 详情图片可划动完整查看（2027-01-01 站长要求） */
+.gallery{display:block;columns:3;column-gap:24px}
+.card{break-inside:avoid;margin:0 0 36px}
+.detail-dialog{overflow:hidden}
+.detail-layout{max-height:92dvh;height:auto}
+.detail-media{display:block;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:25px;scrollbar-width:thin}
+.detail-media img,.detail-media video{width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:0 auto}
+.detail-body{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+@media (max-width:900px){.gallery{columns:2;column-gap:18px}}
+@media (max-width:720px){
+  .detail-layout{grid-template-columns:1fr;overflow-y:auto;max-height:92dvh;-webkit-overflow-scrolling:touch}
+  .detail-media{overflow:visible;padding:20px 20px 4px}
+  .detail-media img,.detail-media video{max-height:none}
+  .detail-body{overflow:visible}
+}
+@media (max-width:560px){.gallery{columns:2;column-gap:14px}.card{margin-bottom:26px}}
