@@ -182,6 +182,11 @@
   function visibleItems() { return filterItems(state.items, state.filters, isAdmin()); }
 
   function renderAll() { renderStats(); renderFilters(); renderGallery(); renderAdminChrome(); }
+  var lastColCount = window.innerWidth > 900 ? 3 : 2;
+  window.addEventListener("resize", function () {
+    var n = window.innerWidth > 900 ? 3 : 2;
+    if (n !== lastColCount) { lastColCount = n; renderGallery(); }
+  });
 
   function renderStats() {
     var pub = state.items.filter(function (i) { return isAdmin() || i.status === "published"; });
@@ -257,7 +262,16 @@
       ? "共 " + items.length + " 条" + (state.filters.category !== "all" ? " · 分类「" + state.filters.category + "」" : "") +
         (state.filters.query ? " · 关键词「" + state.filters.query + "」" : "")
       : "";
-    items.forEach(function (item) {
+    // Z 字排列：按顺序轮流放进各列，第一行左→右最新，越往下越早
+    var colCount = window.innerWidth > 900 ? 3 : 2;
+    var cols = [];
+    for (var c = 0; c < colCount; c++) {
+      var col = document.createElement("div");
+      col.className = "gallery-col";
+      gallery.appendChild(col);
+      cols.push(col);
+    }
+    items.forEach(function (item, index) {
       var card = document.createElement("article");
       card.className = "card";
       card.tabIndex = 0;
@@ -278,7 +292,7 @@
       card.addEventListener("keydown", function (ev) {
         if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); openDetail(item.id); }
       });
-      gallery.appendChild(card);
+      cols[index % colCount].appendChild(card);
     });
   }
 

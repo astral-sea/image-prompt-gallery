@@ -279,3 +279,9 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
 .detail-tabs button[aria-selected="true"]{color:var(--ink);font-weight:650;border-bottom-color:var(--seal)}
 .detail-tab-panel{white-space:pre-wrap;word-break:break-word;font-size:15px;line-height:1.95;color:var(--ink-soft);padding:16px 2px 4px;min-height:120px}
 .detail-copy{width:100%;min-height:52px;border-radius:999px;font-size:15px;margin-top:14px}
+
+/* Z 字瀑布流：JS 分列轮流放置（最新在第一行左→右，越下越早） */
+.gallery{display:flex;columns:unset;gap:24px;align-items:flex-start}
+.gallery-col{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+@media (max-width:900px){.gallery{gap:18px}}
+@media (max-width:560px){.gallery{gap:14px}}
