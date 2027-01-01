@@ -89,7 +89,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .dialog-close{position:absolute;top:14px;right:14px;z-index:2;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);background:var(--paper-raised);font-size:20px;cursor:pointer;line-height:1;transition:all .15s}
 .dialog-close:hover{background:var(--ink);color:var(--on-ink)}
 .detail-layout{display:grid;grid-template-columns:1.05fr 1fr;max-height:92vh}
-.detail-media{display:grid;place-items:center;background:var(--paper-sunk);min-height:280px;padding:30px}
+.detail-media{display:grid;place-items:center;align-content:center;background:var(--paper-sunk);min-height:280px;padding:30px}
 .detail-media img,.detail-media video{width:100%;height:auto;max-height:calc(92vh - 60px);object-fit:contain;display:block;border-radius:var(--radius);box-shadow:var(--shadow-img)}
 .detail-body{padding:36px 36px 36px 32px;overflow-y:auto}
 .detail-body h2{margin:0 36px 8px 0;font-size:26px}
