@@ -38,6 +38,29 @@
       var ta = Date.parse(a.createdAt || 0) || 0, tb = Date.parse(b.createdAt || 0) || 0;
       return filters.sort === "oldest" ? ta - tb : tb - ta;
     });
+    if (filters.sort === "mixed") {
+      // 竖图/横图交错：组内按 id 哈希伪随机打散（稳定不跳），再竖横轮流取
+      var hash = function (item) {
+        var h = 2166136261, str = String(item.id || item.title || "");
+        for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+        return h >>> 0;
+      };
+      var ratio = function (item) {
+        var m = item.media || {};
+        return (m.width > 0 && m.height > 0) ? m.width / m.height : 0.75;
+      };
+      var portrait = out.filter(function (i) { return ratio(i) < 1; })
+        .sort(function (a, b) { return hash(a) - hash(b); });
+      var landscape = out.filter(function (i) { return ratio(i) >= 1; })
+        .sort(function (a, b) { return hash(a) - hash(b); });
+      var mixed = [], pi = 0, li = 0;
+      while (pi < portrait.length || li < landscape.length) {
+        if (pi < portrait.length) mixed.push(portrait[pi++]);
+        if (li < landscape.length) mixed.push(landscape[li++]);
+        if (pi < portrait.length) mixed.push(portrait[pi++]);
+      }
+      return mixed;
+    }
     return out;
   }
 
@@ -126,7 +149,7 @@
   /* ---------- 浏览器端 ---------- */
   var state = {
     data: null, items: [], categories: [],
-    filters: { query: "", type: "all", category: "all", sort: "newest" },
+    filters: { query: "", type: "all", category: "all", sort: "mixed" },
     admin: { token: sessionStorage.getItem(TOKEN_KEY) || "", login: "" },
     editingId: "", quickFiles: []
   };

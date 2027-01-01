@@ -7,8 +7,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data: blob:; media-src 'self' https: blob:; style-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'self'">
   <title>拾光提示词库 · 图片与视频提示词</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/tokens.css?v=20270101m">
-  <link rel="stylesheet" href="assets/styles.css?v=20270101m">
+  <link rel="stylesheet" href="assets/tokens.css?v=20270101n">
+  <link rel="stylesheet" href="assets/styles.css?v=20270101n">
 </head>
 <body>
   <header class="site-header">
@@ -52,6 +52,7 @@
         <div id="type-filters" class="chip-group" role="group" aria-label="按类型筛选"></div>
         <label class="sort-label">排序
           <select id="sort-select">
+            <option value="mixed" selected>竖横交错</option>
             <option value="newest">最新优先</option>
             <option value="oldest">最早优先</option>
             <option value="title">标题 A–Z</option>
@@ -210,6 +211,6 @@
   <div id="toast" class="toast" role="status" hidden></div>
 
   <script src="assets/config.js"></script>
-  <script src="assets/app.js?v=20270101m"></script>
+  <script src="assets/app.js?v=20270101n"></script>
 </body>
 </html>
