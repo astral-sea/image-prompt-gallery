@@ -53,11 +53,17 @@
         .sort(function (a, b) { return hash(a) - hash(b); });
       var landscape = out.filter(function (i) { return ratio(i) >= 1; })
         .sort(function (a, b) { return hash(a) - hash(b); });
-      var mixed = [], pi = 0, li = 0;
+      // 棋盘式交错：按 3 列 Z 字位置排，(行+列) 奇偶决定竖/横，
+      // 保证每一列内部也竖横交替，不会出现两侧全竖、中间全横
+      var mixed = [], pi = 0, li = 0, pos = 0;
       while (pi < portrait.length || li < landscape.length) {
-        if (pi < portrait.length) mixed.push(portrait[pi++]);
-        if (li < landscape.length) mixed.push(landscape[li++]);
-        if (pi < portrait.length) mixed.push(portrait[pi++]);
+        var row = Math.floor(pos / 3), col = pos % 3;
+        var wantPortrait = (row + col) % 2 === 0;
+        if (wantPortrait && pi < portrait.length) mixed.push(portrait[pi++]);
+        else if (!wantPortrait && li < landscape.length) mixed.push(landscape[li++]);
+        else if (pi < portrait.length) mixed.push(portrait[pi++]);
+        else mixed.push(landscape[li++]);
+        pos++;
       }
       return mixed;
     }
