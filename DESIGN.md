@@ -18,3 +18,11 @@ Hallmark（Nutlope/hallmark，值得装）与花叔设计（alchaincyf/huashu-de
 ## 功能不变
 访客免登录浏览/筛选/搜索/排序/详情复制；管理员隐藏入口 #admin；
 上传（选择/拖拽/粘贴）后由 Muse 自动解析发布。
+
+## 2027-01-01 Frame Atlas 参照版
+站长指定参照 https://lhlgithub.github.io/frame-atlas/ （画风志）：米白底 #FAF9F6、
+墨 #1D1D1B、红 #E34829、宋体 900 大标题、首屏圆角图鉴面板（左文右图）、
+三列网格卡片（圆角 13px）、灰色胶囊筛选、详情左图右文。
+与参照站的差异：参照站卡片用 16:9 裁切，本站图片多为竖图，站长要求完整展示，
+故卡片图片一律原比例 height:auto / object-fit:contain，不裁切、不拉伸；
+网格 align-items:start 防错位，hover 不缩放（避免边缘被切）。
