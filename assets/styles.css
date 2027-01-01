@@ -235,3 +235,23 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
   .detail-layout{height:auto}
   .detail-media,.detail-body{height:auto}
 }
+
+/* 去多余留白（2027-01-01 站长截图反馈：首屏图上下米色条） */
+.hero-cover{background:var(--paper-sunk);min-height:0}
+.hero-cover img{height:100%;max-height:none;object-fit:cover;object-position:center}
+.intro{padding:clamp(26px,2.6vw,44px)}
+.hero h1{font-size:clamp(34px,3.8vw,56px);margin-bottom:14px}
+.stats{margin-top:22px}
+.hero{padding:2px 0 4px}
+.toolbar{padding:18px 0 12px}
+.gallery-band{padding-bottom:48px}
+.detail-media{padding:16px;background:#F0EFE9}
+.detail-body{padding:26px 28px}
+.prompt-block{padding:13px 16px;margin:10px 0}
+.dialog{padding:28px}
+.empty-state{padding:44px var(--margin)}
+.site-footer{padding:20px 0}
+@media (max-width:900px){
+  .hero-cover img{height:auto;object-fit:contain}
+  .detail-media{padding:14px 14px 2px}
+}
