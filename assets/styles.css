@@ -266,3 +266,5 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
 .sort-label select{margin-left:0;min-height:34px;padding:4px 12px}
 .result-summary{margin:14px 0 18px}
 .gallery-band{padding-top:0}
+
+.sort-label{white-space:nowrap}
