@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20270101-154150-mycoqhvnqi5u",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:42",
-      "category": "未分类",
+      "status": "published",
+      "title": "霓虹机甲回眸 · 赛博古城夜色",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "机甲",
+        "赛博朋克",
+        "霓虹夜景",
+        "国风科幻"
       ],
-      "description": "",
+      "description": "背景的霓虹楼阁与前景的透明机甲共用同一套蓝紫粉光色，人物回眸的视线把两层空间缝在一起；飘动的透明纱带在机械线条之外补上柔软的东方笔意。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实国风赛博机甲人像，9:16竖幅全身偏右构图，一位成年女性半蹲侧坐、回头望向镜头，神情清澈带一丝忧郁：乌黑长发松松盘起，几缕碎发垂落脸侧，耳侧佩戴发光的蓝色圆形机械耳饰；精致妆容，长睫毛，淡红唇色，肌肤白皙；身穿透明虹彩外骨骼机甲，甲片折射蓝紫粉霓虹光泽，覆盖肩臂、躯干与双腿，关节与腰侧露出精密机械结构与发光核心，半透明纱带自肩背飘飞环绕画面；背景为夜色中的赛博古城，左侧中式楼阁轮廓被青蓝与粉色霓虹勾边，高楼灯火与全息光纹虚化成光斑，下方水面倒映霓虹，整体蓝紫粉配色，浅景深，机械细节与透明材质折射清晰，氛围梦幻绚丽，无文字、无水印。",
+        "en": "Semi-realistic Chinese cyberpunk mecha portrait, 9:16 vertical full-length composition with the subject right of center, an adult woman crouching sideways and turning her head to look back at the camera, clear-eyed with a hint of melancholy: black hair loosely pinned up, loose strands framing her face, a glowing blue circular mechanical ear device at her ear; refined makeup, long lashes, soft red lips, fair skin; wearing a transparent iridescent exoskeleton armor refracting blue-violet-pink neon light across her shoulders, arms, torso and legs, precise mechanical structures and glowing cores exposed at the joints and waist, translucent gauze ribbons streaming from her back and swirling around the frame; a cyber ancient city at night behind her, a Chinese pavilion tower outlined in cyan and pink neon on the left, high-rise lights and holographic patterns blurred into bokeh, neon reflections on water below, blue-violet-pink palette, shallow depth of field, crisp mechanical detail and transparent refraction, dreamy radiant atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实国风赛博机甲人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:42",
+        "alt": "霓虹机甲回眸 · 赛博古城夜色",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,35 +50,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:42:30.659Z",
-      "updatedAt": "2027-01-01T07:42:30.659Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-154150.png"
       }
     },
     {
       "id": "pending-pasted-20270101-154049-mycop5ih4t3k",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:41",
-      "category": "未分类",
+      "status": "published",
+      "title": "金发双剑 · 荆棘银链战裙低角度",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "双剑",
+        "金发",
+        "低角度",
+        "暗黑奇幻"
       ],
-      "description": "",
+      "description": "低角度仰拍把人物推成纪念碑式的存在，纯色暖灰背景不抢戏，全部细节压在荆棘银链与半透明纱料的缠绕上；双剑垂在两侧，锋芒与柔美互相制衡。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实暗黑奇幻人像，9:16竖幅低角度仰拍全身构图，一位成年女性居中站立、俯视镜头，双手各握一柄细长弯剑垂于身侧，神情高傲冷峻：浅金色中长发微卷蓬松，几缕发丝垂落脸侧，耳戴银链耳坠；精致妆容，蓝灰色眼眸，长睫毛，淡红唇色，肌肤白皙；身穿灰褐色半透明薄纱战裙，露肩长纱袖，裙身缠绕荆棘藤蔓造型的银黑色金属链饰与细链，高开衩裙摆层层飘动，腰间金属链带收束；背景为纯色暖灰米色渐变，柔和的侧上方光线勾勒发丝与肩线，整体暖灰与银黑配色，浅景深，金属链饰、纱料与剑身纹样细节清晰，氛围庄严凌厉，无文字、无水印。",
+        "en": "Semi-realistic dark fantasy portrait, 9:16 vertical full-length low-angle shot, an adult woman standing centered and looking down at the camera, holding a slender curved sword in each hand lowered at her sides, proud and cold: tousled shoulder-length pale blonde wavy hair, loose strands framing her face, silver chain earrings; refined makeup, blue-grey eyes, long lashes, soft red lips, fair skin; wearing a grey-brown translucent gauze battle dress with off-shoulder sheer long sleeves, entwined with thorn-vine silver-black metal chain ornaments and fine chains, a high-slit layered skirt billowing, a metal chain belt cinching the waist; plain warm grey-beige gradient background, soft light from the upper side rimming her hair and shoulders, warm grey and silver-black palette, shallow depth of field, crisp detail in metal chains, gauze and engraved sword blades, solemn and formidable atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实暗黑奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:41",
+        "alt": "金发双剑 · 荆棘银链战裙低角度",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -85,35 +98,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:41:27.977Z",
-      "updatedAt": "2027-01-01T07:41:27.977Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-154049.png"
       }
     },
     {
       "id": "pending-pasted-20270101-153954-mycon6yvxtet",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:39",
-      "category": "未分类",
+      "status": "published",
+      "title": "翠发机甲 · 透明虹彩外骨骼与古建窗棂",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "机甲",
+        "绿发",
+        "虹彩透明",
+        "国风科幻"
       ],
-      "description": "",
+      "description": "透明虹彩外骨骼与身后的雕花窗棂、粉色宫灯形成新旧对撞，粉紫蓝的折射光在甲片间流动；翠绿长发是画面里唯一的自然色，把科幻感拉回东方语境。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实国风科幻机甲人像，9:16竖幅全身偏右构图，一位成年女性侧坐于深色木桌边缘、双腿交叠伸向左下，抬眼望向镜头，神情清冷：及腰翠绿色长发被微风吹拂，发侧别透明虹彩蝴蝶发饰并垂细链；精致妆容，长睫毛，淡红唇色，肌肤白皙；身穿透明虹彩外骨骼机甲，甲片呈蓝紫粉渐变折射光泽，覆盖肩臂、躯干与双腿，关节处有精密机械结构与粉色发光核心，颈部为透明高领甲片；背景为虚化的中式庭院，左侧深色雕花窗棂，悬挂粉色半透明宫灯，柔和的晨光穿过薄雾，整体翠绿与蓝紫虹彩配色，浅景深，机械细节与透明材质折射清晰，氛围清冷梦幻，无文字、无水印。",
+        "en": "Semi-realistic Chinese-style sci-fi mecha portrait, 9:16 vertical full-length composition with the subject right of center, an adult woman sitting sideways on the edge of a dark wooden table, legs crossed and extending toward the lower left, eyes raised to the camera, cool and distant: waist-length emerald green hair stirred by a breeze, a translucent iridescent butterfly hair ornament with fine dangling chains; refined makeup, long lashes, soft red lips, fair skin; wearing a transparent iridescent exoskeleton armor with blue-violet-pink gradient refractions covering her shoulders, arms, torso and legs, precise mechanical joints with glowing pink cores, a transparent high collar piece at the neck; blurred Chinese courtyard behind her, dark carved lattice window on the left, hanging pink translucent palace lanterns, soft morning light through thin mist, emerald green with blue-violet iridescent palette, shallow depth of field, crisp mechanical detail and transparent material refraction, cool dreamy atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实国风科幻机甲人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:39",
+        "alt": "翠发机甲 · 透明虹彩外骨骼与古建窗棂",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -127,35 +146,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:39:56.550Z",
-      "updatedAt": "2027-01-01T07:39:56.550Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-153954.png"
       }
     },
     {
       "id": "pending-pasted-20270101-153632-mycokn9aj7pc",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:37",
-      "category": "未分类",
+      "status": "published",
+      "title": "紫纱眠颜 · 逆光花瓣中的侧卧特写",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "特写",
+        "横幅构图",
+        "逆光",
+        "薄纱"
       ],
-      "description": "",
+      "description": "横幅特写只取面部与肩颈，右上角的强逆光把薄纱、发丝和飘落花瓣全部点亮成光晕；粉色腮红是唯一的色彩锚点，安静里带一点易碎感。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实唯美特写人像，16:9横幅近景构图，一位成年女性侧卧、脸颊轻枕在自己的手臂上，双眼半阖、目光低垂，神情安静易碎：乌黑长发如水般散落，几缕湿润发丝贴在额前与脸侧；清透妆容，脸颊大面积粉色腮红，长睫毛，淡粉唇色，肌肤细腻通透；身披浅紫灰色半透明薄纱，纱料带细闪与金线纹样，层层包裹肩臂并在画面边缘虚化；右上角强烈的暖白逆光穿透薄雾洒下，空气中漂浮细小光尘与几片粉色花瓣，整体灰紫与暖白配色，极浅景深，睫毛、发丝与纱料纹理清晰，氛围静谧梦幻，无文字、无水印。",
+        "en": "Semi-realistic ethereal close-up portrait, 16:9 horizontal tight composition, an adult woman lying on her side with her cheek resting gently on her own arm, eyes half closed, gaze lowered, serene and fragile: black hair flowing like water, a few damp strands clinging to her forehead and cheek; luminous makeup, a broad wash of pink blush across her cheeks, long lashes, soft pink lips, delicate translucent skin; draped in pale lavender-grey translucent gauze with subtle glitter and gold-thread patterns, layered around her shoulders and arms and blurring at the frame edges; strong warm-white backlight streaming from the upper right through thin mist, tiny light dust and a few pink petals floating in the air, grey-lavender and warm white palette, extremely shallow depth of field, crisp detail in lashes, hair and gauze texture, quiet dreamy atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实唯美特写人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:37",
+        "alt": "紫纱眠颜 · 逆光花瓣中的侧卧特写",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -169,35 +194,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:37:57.694Z",
-      "updatedAt": "2027-01-01T07:37:57.694Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-153632.png"
       }
     },
     {
       "id": "pending-pasted-20270101-153600-mycoi65i8fmk",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:36",
-      "category": "未分类",
+      "status": "published",
+      "title": "樱粉猫耳 · 花下铃铛与薄纱短裙",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "猫耳",
+        "樱花",
+        "粉色",
+        "古风奇幻"
       ],
-      "description": "",
+      "description": "整幅画面被樱粉色统摄：花瓣、薄纱、毛边与腮红同属一个色阶，只靠明暗和质感分层；猫耳与金铃铛是两个记忆点，逆光把发丝和纱边都镶上金边，甜而不腻。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实古风奇幻人像，9:16竖幅大半身构图，一位成年女性侧坐于深色雕花木栏上、回头望向镜头，神情清甜：及腰乌黑长发被微风扬起，头顶一对粉白色毛绒猫耳，发间别粉色花朵发饰并垂落金链与粉色流苏；精致妆容，粉色腮红与眼影，长睫毛，水润粉唇，肌肤白皙通透；身穿樱粉色半透明薄纱古风短裙，露肩长纱袖，金线花卉刺绣，腰间缀宝石腰链并垂一枚金色铃铛，裙摆带白色毛绒滚边与层层荷叶边，纱质飘带向左飘飞；背景为虚化的樱花林与中式亭台轮廓，粉色花瓣在逆光中飘落，空气中光尘闪烁，整体樱粉与暖金配色，柔光浅景深，毛发、薄纱与铃铛细节清晰，氛围梦幻甜美，无文字、无水印。",
+        "en": "Semi-realistic ancient-Chinese fantasy portrait, 9:16 vertical three-quarter composition, an adult woman sitting sideways on a dark carved wooden railing and turning to look at the camera with a sweet gentle expression: waist-length black hair lifted by a light breeze, a pair of pink-white fluffy cat ears on top of her head, pink floral hair ornaments with dangling gold chains and pink tassels; refined makeup, pink blush and eyeshadow, long lashes, glossy pink lips, fair luminous skin; wearing a sakura-pink translucent gauze ancient-style short dress with off-shoulder sheer long sleeves, gold-thread floral embroidery, a jeweled waist chain with a hanging golden bell, white faux-fur trim and layered ruffles at the hem, gauze ribbons fluttering to the left; blurred cherry blossom grove and Chinese pavilion silhouettes behind her, pink petals drifting in backlight, sparkling light dust in the air, sakura pink and warm gold palette, soft light, shallow depth of field, crisp detail in fur, gauze and the bell, dreamy sweet atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实古风奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:36",
+        "alt": "樱粉猫耳 · 花下铃铛与薄纱短裙",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -211,35 +242,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:36:02.213Z",
-      "updatedAt": "2027-01-01T07:36:02.213Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-153600.png"
       }
     },
     {
       "id": "pending-pasted-20270101-153126-mycocavm0r0v",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:31",
-      "category": "未分类",
+      "status": "published",
+      "title": "紫纱红绦 · 雕花屏风前的忧思横幅",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "横幅构图",
+        "屏风",
+        "电影感"
       ],
-      "description": "",
+      "description": "16:9横幅把人物压到右侧三分之一，左侧留给虚化的雕花屏风与窗光，空间感立刻拉开；浅紫薄纱与深红系带、发间白花的冷暖对照，配上微蹙的眉眼，忧思情绪被光线稳稳托住。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实古风电影感人像，16:9横幅构图，人物位于画面右侧三分之一处，一位成年女性侧坐于深色木榻边缘，双腿自然交叠伸向左下，微微蹙眉、目光低垂，神情忧思柔弱：乌黑长发松松盘起，点缀白色小花与金色发饰，几缕碎发垂落脸侧，耳戴细长流苏耳坠；清淡妆容，红唇，肌肤白皙；身穿浅紫色半透明薄纱古风短裙，露肩设计，胸前以深红细带交叉系结，裙身缀红色花朵刺绣与金线纹样，腰间垂深红长绦，宽松纱袖层层堆叠；背景为虚化的中式室内，左侧大面积深色镂空雕花屏风，窗棂透入柔和的灰调天光，整体低饱和灰紫与深红配色，浅景深，胶片颗粒感，氛围安静哀婉，无文字、无水印。",
+        "en": "Semi-realistic ancient-Chinese cinematic portrait, 16:9 horizontal composition with the subject occupying the right third of the frame, an adult woman sitting sideways on the edge of a dark wooden couch, legs crossed and extending toward the lower left, brows slightly furrowed, gaze lowered, wistful and fragile: black hair loosely pinned up with small white flowers and gold ornaments, loose strands framing her face, long tassel earrings; soft makeup, red lips, fair skin; wearing a pale lavender translucent gauze ancient-style short dress with off-shoulder sleeves, deep red cords crisscrossing and tied at the chest, red floral embroidery and gold thread patterns, a long deep-red sash at the waist, layered billowing sheer sleeves; blurred Chinese interior behind her, a large dark carved openwork screen filling the left side, soft grey daylight filtering through lattice windows, muted grey-lavender and deep red palette, shallow depth of field, subtle film grain, quiet melancholic atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "半写实古风电影感人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:31",
+        "alt": "紫纱红绦 · 雕花屏风前的忧思横幅",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -253,35 +290,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:31:28.402Z",
-      "updatedAt": "2027-01-01T07:31:28.402Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-153126.png"
       }
     },
     {
       "id": "pending-pasted-20270101-152952-mycoaae4mlmk",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 15:29",
-      "category": "未分类",
+      "status": "published",
+      "title": "红纱银冠 · 宫殿晨光中的垂眸微笑",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "红纱",
+        "银冠",
+        "宫殿光影"
       ],
-      "description": "",
+      "description": "暖金晨光从左侧斜切入画，银丝头冠的垂链与层层红白薄纱被一一勾亮；人物垂眸浅笑、侧身回望，繁复刺绣与虚化的雕花窗棂形成疏密对照，华丽而不喧闹。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实古风奇幻人像，9:16竖幅全身偏右构图，一位成年女性侧身跪坐于红色纹样地毯上、上身轻转回望镜头，垂眸浅笑，神情温柔含蓄：乌黑长发高高盘起，头戴精致银丝枝叶头冠，冠上点缀小颗红宝石，两侧垂落细长银链流苏；清透妆容，粉色腮红，长睫毛，淡红唇色，肌肤白皙细腻；身穿深红与月白色层叠的露肩薄纱长裙，裙身布满银线刺绣与藤蔓纹样，半透明纱幔自肩臂垂落并在地面铺展成长长拖尾；背景为虚化的中式宫殿内景，右侧深色雕花木窗棂，左侧暖金晨光穿过薄雾斜射入画，空气中浮尘微光，浅景深，纱料、银饰与发丝细节清晰，整体暖金与深红配色，氛围典雅梦幻，无文字、无水印。",
+        "en": "Semi-realistic ancient-Chinese fantasy portrait, 9:16 vertical full-length composition with the subject placed right of center, an adult woman kneeling sideways on a red patterned carpet, torso turned gently toward the camera, eyes lowered with a soft shy smile: black hair swept up into an elegant bun, an intricate silver filigree branch crown dotted with small red gems, fine silver chain tassels falling on both sides; luminous makeup, pink blush, long lashes, soft red lips, fair delicate skin; wearing a layered off-shoulder gown of deep red and moon-white sheer gauze covered in silver-thread embroidery and vine motifs, translucent veils draping from her shoulders and arms and spreading into a long train across the floor; blurred Chinese palace interior behind her, dark carved wooden lattice window on the right, warm golden morning light slanting through thin mist from the left, dust motes glowing in the air, shallow depth of field, crisp detail in gauze, silverwork and hair, warm gold and deep red palette, elegant dreamy atmosphere, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "半写实古风奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 15:29",
+        "alt": "红纱银冠 · 宫殿晨光中的垂眸微笑",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -295,9 +338,8 @@
         "license": ""
       },
       "createdAt": "2027-01-01T07:29:54.459Z",
-      "updatedAt": "2027-01-01T07:29:54.459Z",
+      "updatedAt": "2027-01-01T07:46:56.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-152952.png"
       }
     },
