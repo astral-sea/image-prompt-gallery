@@ -58,7 +58,9 @@ node tests/app.test.js   # 运行测试
 
 ```
 index.html                  页面结构
-assets/styles.css           样式（桌面/移动自适应，深色模式跟随系统）
+DESIGN.md                   Persimmon Clutch 设计规范（源头）
+assets/tokens.css           统一设计 Token（颜色/字体/间距/阴影）
+assets/styles.css           样式（只引用 Token，桌面/移动自适应）
 assets/app.js               浏览/筛选/搜索/详情/管理员增删改
 assets/config.js            仓库配置（无密钥）
 data/prompts.json           全部提示词数据
