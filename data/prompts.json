@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20270101-163249-mycqk8mfo1ec",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:33",
-      "category": "未分类",
+      "status": "published",
+      "title": "帘后倚榻 · 粉金刺绣与晨光",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "倚榻",
+        "粉金",
+        "写实"
       ],
-      "description": "",
+      "description": "前景木格窗框虚化成画框，人物倚榻望向镜头，粉金刺绣与晨光同色温，层层纱帐把空间推深。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实摄影风古风人像，16:9横幅，一位成年东亚女性侧卧倚在榻上，位于画面左侧，望向镜头、浅笑嫣然，乌发高盘发髻，戴金色花饰与垂坠步摇，妆容精致、唇色柔红；身穿粉金色刺绣抹胸与短裙，金线花卉纹样与垂坠金链流苏繁复，藕粉色薄纱披帛绕臂，露出纤细腰肢与修长双腿；身下是层叠的丝绸被褥与刺绣枕头；背景是透光的纱帐与雕花木窗，晨光柔和洒入，前景右侧虚化的深色木格窗框形成画中画；暖粉金色调，浅景深，皮肤与丝绸质感真实，慵懒华美，无文字、无水印。",
+        "en": "Photorealistic classical-style portrait, 16:9 wide composition, an adult East Asian woman reclining on her side on a couch on the left of the frame, looking at the camera with a soft smile, black hair in a high bun with gold floral ornaments and dangling hairpins, refined makeup and soft red lips; wearing a pink-and-gold embroidered strapless top and short skirt with intricate gold floral patterns and dangling gold chain tassels, a blush-pink sheer shawl around her arms, slender waist and long legs revealed; layered silk bedding and an embroidered pillow beneath her; translucent gauze curtains and carved wooden windows behind, soft morning light streaming in, a blurred dark wooden lattice window frame in the right foreground creating a frame-within-frame; warm pink-gold palette, shallow depth of field, realistic skin and silk texture, languid and opulent, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "写实古风倚榻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:33",
+        "alt": "帘后倚榻 · 粉金刺绣与晨光",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,35 +50,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:33:37.959Z",
-      "updatedAt": "2027-01-01T08:33:37.959Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-163249.png"
       }
     },
     {
       "id": "pending-pasted-20270101-163148-mycqiug7wxx7",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:32",
-      "category": "未分类",
+      "status": "published",
+      "title": "红白泼墨 · 花浪中的侧影",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "泼墨",
+        "红白",
+        "花浪",
+        "侧影"
       ],
-      "description": "",
+      "description": "红白颜料如巨浪从左向右涌向人物，白色花朵在浪尖凝固，人物侧影立于浪前，黑底让红白对比拉到极致。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实奇幻人像，16:9横幅，一位成年东亚女性立于画面右侧，侧身低头、闭目沉静，深棕卷发披肩，戴白色花形长耳饰，淡妆红唇，肌肤白皙；身穿红白相间的薄纱长裙，露背露肩、高开衩，裙料如被颜料浸染；她身后与左侧是翻涌的红白泼墨巨浪，如颜料与花瓣凝固成的海啸，白色立体花朵在浪中绽放，红白颜料颗粒与水珠飞溅悬浮；纯黑背景，强烈的红、白、黑三色对比，雕塑般的肌理与动势，戏剧张力十足，无文字、无水印。",
+        "en": "Semi-realistic fantasy portrait, 16:9 wide composition, an adult East Asian woman standing on the right side of the frame in profile, head bowed with eyes closed in quiet contemplation, dark brown wavy hair over her shoulders, long white floral earrings, light makeup with red lips, luminous fair skin; wearing a red-and-white sheer gown, backless and off-shoulder with a high slit, fabric as if soaked in pigment; behind her and to the left surges a huge wave of red and white splashed ink, like a tsunami of frozen pigment and petals, sculptural white flowers blooming within the wave, red and white paint particles and droplets suspended mid-air; pure black background, intense red-white-black contrast, sculptural texture and momentum, full of dramatic tension, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "红白泼墨花浪人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:32",
+        "alt": "红白泼墨 · 花浪中的侧影",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -85,35 +98,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:32:32.935Z",
-      "updatedAt": "2027-01-01T08:32:32.935Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-163148.png"
       }
     },
     {
       "id": "pending-pasted-20270101-163043-mycqhju4sxdo",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:31",
-      "category": "未分类",
+      "status": "published",
+      "title": "溪石回眸 · 雾蓝刺绣汉服",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "汉服",
+        "雾蓝",
+        "溪流",
+        "写实"
       ],
-      "description": "",
+      "description": "高角度俯拍，人物仰头笑望镜头，雾蓝刺绣与背景溪石同色系，冷调里靠笑容和暖肤色提亮。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实摄影风汉服人像，16:9横幅，高角度俯拍，一位成年东亚女性坐在溪边岩石上，位于画面中央，仰头望向镜头、笑容灿烂，乌发松挽低髻，戴银色花形发饰与垂坠流苏，妆容清透、唇色粉润；身穿雾蓝色刺绣汉服，宽大交领露肩，银线花卉纹样繁复，薄纱广袖，腰间束带垂流苏，细金项链点缀颈间；背景虚化：灰蓝溪石与潺潺流水，左侧深色木栏杆与石阶；整体冷蓝灰调，柔和漫射光，皮肤质感真实，清新灵动，无文字、无水印。",
+        "en": "Photorealistic hanfu portrait, 16:9 wide composition, high-angle shot, an adult East Asian woman sitting on rocks beside a stream at the center of the frame, looking up at the camera with a radiant smile, black hair in a loose low bun with silver floral hair ornaments and dangling tassels, fresh translucent makeup and rosy lips; wearing a misty-blue embroidered hanfu with a wide off-shoulder crossover collar, intricate silver floral patterns, sheer wide sleeves, a waist sash with tassels, and a delicate gold necklace; blurred background of grey-blue stream rocks and flowing water, a dark wooden railing and stone steps on the left; overall cool blue-grey palette, soft diffused light, realistic skin texture, fresh and lively, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "写实雾蓝汉服人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:31",
+        "alt": "溪石回眸 · 雾蓝刺绣汉服",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -127,35 +146,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:31:32.524Z",
-      "updatedAt": "2027-01-01T08:31:32.524Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-163043.png"
       }
     },
     {
       "id": "pending-pasted-20270101-163013-mycqg6k8ojs6",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:30",
-      "category": "未分类",
+      "status": "published",
+      "title": "抱狐神女 · 红衣金冠与青纱",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "红狐",
+        "神女",
+        "牡丹",
+        "金冠"
       ],
-      "description": "",
+      "description": "红衣与青纱的撞色撑起全图，怀中红狐与人物同向垂眸，背景圆形金纹光环如神龛，粉色牡丹在前景虚化。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实奇幻人像，16:9横幅，一位成年东亚女性位于画面右侧，垂眸低头，神情温柔清冷，乌发高盘，戴繁复金色凤冠与红宝石、垂坠金链，额间一点红饰，淡妆红唇；身穿深红色金线刺绣长裙，露肩设计，层层青绿色薄纱披帛绕臂飘飞，金色腰链垂坠；她怀中抱着一只橙红毛色的小狐狸，狐狸眯眼依偎；背景是青绿雾气与一轮巨大的红金圆形纹样光环，粉色牡丹在前景与四周虚化绽放，花瓣飘落；红与青的强烈撞色，柔光弥漫，油画质感，华美梦幻，无文字、无水印。",
+        "en": "Semi-realistic fantasy portrait, 16:9 wide composition, an adult East Asian woman on the right side of the frame, head bowed with downcast eyes, gentle yet cool expression, black hair in a high bun with an ornate gold phoenix crown, rubies and dangling gold chains, a red ornament on her forehead, light makeup with red lips; wearing a deep red gown with gold embroidery, off-shoulder cut, layers of teal sheer sashes winding around her arms and fluttering, gold waist chains draping down; she cradles a small orange-red fox in her arms, the fox nestling with half-closed eyes; behind her teal mist and a huge red-and-gold circular patterned halo, pink peonies blooming blurred in the foreground and around her, petals falling; bold red-versus-teal color contrast, diffused soft light, painterly texture, opulent and dreamy, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "抱狐红衣神女奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:30",
+        "alt": "抱狐神女 · 红衣金冠与青纱",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -169,35 +194,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:30:28.664Z",
-      "updatedAt": "2027-01-01T08:30:28.664Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-163013.png"
       }
     },
     {
       "id": "pending-pasted-20270101-162857-mycqetfmnfy3",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:29",
-      "category": "未分类",
+      "status": "published",
+      "title": "雪山回眸 · 藏地盛装与经幡",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "藏服",
+        "雪山",
+        "经幡",
+        "写实"
       ],
-      "description": "",
+      "description": "写实摄影感，人物回眸浅笑占前景，酒红与米白盛装上的绿松石、珊瑚珠链细节拉满，雪山寺庙与经幡虚化成背景。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实摄影风人像，16:9横幅，一位成年东亚女性在高原山地回眸浅笑，位于画面中央偏左，长发被山风吹扬，戴银质绿松石额饰与长垂坠耳饰，妆容清透、笑容明媚；身穿酒红色与米白色藏式盛装，金线刺绣繁复，绿松石、珊瑚与银饰珠链层层垂坠，露肩露腰、高开衩裙摆；背景虚化：远处雪山连绵，右侧山坡上白墙金顶的藏式寺庙，左下角五彩经幡随风飘动；明亮日光，浅景深，皮肤与织物质感真实，高原清透空气感，无文字、无水印。",
+        "en": "Photorealistic portrait, 16:9 wide composition, an adult East Asian woman on a highland mountainside turning back with a gentle smile, centered slightly left, long hair blown by the mountain wind, wearing a silver and turquoise forehead ornament and long dangling earrings, fresh translucent makeup and a bright smile; dressed in a burgundy and cream Tibetan festive outfit with intricate gold embroidery, layered turquoise, coral and silver bead chains, off-shoulder and bare-waist cut with a high-slit skirt; blurred background of snow-capped mountains, a white-walled golden-roofed Tibetan monastery on the right hillside, colorful prayer flags fluttering in the lower left; bright daylight, shallow depth of field, realistic skin and fabric texture, crisp highland air, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "写实藏地盛装人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:29",
+        "alt": "雪山回眸 · 藏地盛装与经幡",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -211,35 +242,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:29:24.994Z",
-      "updatedAt": "2027-01-01T08:29:24.994Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-162857.png"
       }
     },
     {
       "id": "pending-pasted-20270101-162736-mycqdi5fnhjn",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:28",
-      "category": "未分类",
+      "status": "published",
+      "title": "月下秋千 · 玉兔与广寒宫",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "嫦娥",
+        "月亮",
+        "秋千",
+        "玉兔"
       ],
-      "description": "",
+      "description": "嫦娥、玉兔、满月、亭台四件套齐全却不拥挤：人物居左中景，满月与楼阁在右后景呼应，青色溪水点亮冷银画面。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实仙侠人像，16:9横幅，一位成年东亚女性如嫦娥般坐在古树下的绳索秋千上，位于画面左侧，低头垂眸、神情清冷，乌黑长发披散，戴银色雪花发冠与发光的圆形光环头饰，垂坠水晶流苏；身穿层叠的银白薄纱广袖长裙，纱料如月光般透亮飘飞；秋千旁的枝桠上坐着一只小白兔；背景右侧一轮巨大满月悬在夜空，月下是雾气中的中式亭台楼阁与石阶，山下青色溪流潺潺；雪花与花瓣飘落，冷银蓝月光笼罩全图，细节精致，空灵梦幻，无文字、无水印。",
+        "en": "Semi-realistic xianxia portrait, 16:9 wide composition, an adult East Asian woman like the moon goddess Chang'e sitting on a rope swing beneath an ancient tree on the left side of the frame, head bowed with downcast eyes and a cool serene expression, long black hair flowing loose, wearing a silver snowflake crown and a glowing circular halo headdress with crystal tassels; dressed in layered silver-white sheer wide-sleeved robes, fabric translucent and fluttering like moonlight; a small white rabbit sits on a branch beside the swing; in the right background a huge full moon hangs in the night sky above a misty Chinese pavilion and stone steps, a turquoise stream flowing below; snowflakes and petals falling, cold silver-blue moonlight over the whole scene, exquisite detail, ethereal and dreamy, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "月夜仙宫秋千人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:28",
+        "alt": "月下秋千 · 玉兔与广寒宫",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -253,35 +290,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:28:23.715Z",
-      "updatedAt": "2027-01-01T08:28:23.715Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-162736.png"
       }
     },
     {
       "id": "pending-pasted-20270101-162644-mycqbvgilwwq",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:27",
-      "category": "未分类",
+      "status": "published",
+      "title": "星海闭目 · 红白云纱神女",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "神女",
+        "星空",
+        "红白",
+        "油画感"
       ],
-      "description": "",
+      "description": "人物闭目仰首位于右侧，左侧大面积留给星空；颈侧一束暖金光如神光落下，红白云纱在身下翻涌成海。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "厚涂油画风奇幻人像，16:9横幅，一位成年东亚女性位于画面右侧，闭目微微仰首，神情宁静出尘，乌发高盘，戴繁复金色花冠与白色花朵、垂坠珠链耳饰，淡妆、唇色柔和；身穿层叠的灰白薄纱长袍，胸前金色珠链刺绣繁复，一条深红丝带绕身飘舞；她身下与周围是翻涌的红、白、灰云雾如星海波浪，白色花团在云中绽放，红色花瓣与星尘飞散；左侧大面积深黑星空留白，一束暖金色光打在她的颈侧与下颌，如神光降临；笔触粗粝、肌理厚重，庄严梦幻，无文字、无水印。",
+        "en": "Impasto oil-painting fantasy portrait, 16:9 wide composition, an adult East Asian woman on the right side of the frame, eyes closed and head tilted slightly upward, serene otherworldly expression, black hair in a high bun with an ornate gold floral crown, white blossoms and dangling beaded earrings, soft makeup and gentle lip color; wearing layered grey-white sheer robes with intricate gold bead embroidery across the chest, a deep red ribbon winding and fluttering around her; beneath and around her churn red, white and grey clouds like waves of a starry sea, white flower clusters blooming in the mist, red petals and stardust scattering; a vast deep-black starry sky filling the left side, a beam of warm golden light falling on her neck and jaw like divine light; rough expressive brushstrokes, heavy paint texture, solemn and dreamy, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "星海云纱神女油画人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:27",
+        "alt": "星海闭目 · 红白云纱神女",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -295,35 +338,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:27:07.650Z",
-      "updatedAt": "2027-01-01T08:27:07.650Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-162644.png"
       }
     },
     {
       "id": "pending-pasted-20270101-162526-mycqajdctjyr",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:26",
-      "category": "未分类",
+      "status": "published",
+      "title": "荷塘提灯 · 红唇与夜荷",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "荷花",
+        "提灯",
+        "红唇",
+        "水墨感"
       ],
-      "description": "",
+      "description": "面部特写占满右半幅，暖黄灯笼是全图唯一暖色光源，与墨绿荷叶、粉白荷苞形成冷暖对照，红唇成为视觉锚点。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写意水墨风人像特写，16:9横幅，一位成年东亚女性从墨绿荷叶丛中探出身，面部位于画面右侧，乌发松挽、簪一朵灰白大花，几缕碎发贴在颊边，眉眼深邃直视镜头，红唇醒目，肌肤在暗光中泛着柔光；她手提一盏暖黄色圆形小灯笼，灯光照亮下巴与手；前景虚化的粉白荷花苞与荷叶，背景是雾气弥漫的深灰绿荷塘，细碎光点如萤火与水雾；整体低饱和墨绿灰调，唯有灯笼暖黄与红唇点睛，水彩晕染质感，幽静神秘，无文字、无水印。",
+        "en": "Expressive ink-wash style portrait close-up, 16:9 wide composition, an adult East Asian woman emerging from dark green lotus leaves, her face on the right side of the frame, black hair loosely pinned with a large pale grey flower, a few strands clinging to her cheek, deep expressive eyes looking into the camera, striking red lips, skin glowing softly in dim light; she holds a small warm-yellow round lantern whose light illuminates her chin and hand; blurred pink-white lotus buds and leaves in the foreground, a misty dark grey-green lotus pond behind, fine specks of light like fireflies and water mist; overall desaturated ink-green and grey palette, with only the warm lantern and red lips as accents, watercolor bleeding texture, quiet and mysterious, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "水墨荷塘提灯人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:26",
+        "alt": "荷塘提灯 · 红唇与夜荷",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -337,35 +386,41 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:26:05.328Z",
-      "updatedAt": "2027-01-01T08:26:05.328Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-162526.png"
       }
     },
     {
       "id": "pending-pasted-20270101-162457-mycq94jeo7mc",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月1日 16:24",
-      "category": "未分类",
+      "status": "published",
+      "title": "黑金流光 · 回眸与熔金星河",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "黑金",
+        "古风",
+        "流体艺术",
+        "回眸"
       ],
-      "description": "",
+      "description": "人物立于右侧三分之一处，黑、白、金三色流体如熔金星河横贯画面，与她黑金薄纱裙的走向连成一体，动势极强。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实奇幻人像，16:9横幅，一位成年东亚女性立于画面右侧，侧身回眸望向镜头，乌发高盘发髻，点缀金色花饰与垂坠金链耳饰，淡妆红唇、肌肤白皙；身穿黑金色薄纱露背长裙，金色刺绣与黑色花饰点缀肩臂，裙摆高开衩、纱料如烟雾飘散；她周围是黑、白、金三色流体艺术的漩涡，如熔化的黄金与银白云气在黑色星空中翻涌，金粉星点飞溅，珍珠与水滴悬浮；强烈的明暗对比，右上方的银白光晕勾勒人物轮廓，油画质感，华丽梦幻，无文字、无水印。",
+        "en": "Semi-realistic fantasy portrait, 16:9 wide composition, an adult East Asian woman standing on the right third of the frame, turning to look back at the camera, black hair in a high bun with gold floral ornaments and dangling gold chain earrings, light makeup with red lips, luminous fair skin; wearing a black-and-gold sheer backless gown with gold embroidery and dark floral accents on the shoulders, high slit skirt, fabric drifting like smoke; around her swirls black, white and gold fluid art, like molten gold and silver clouds churning through a black starry void, gold dust and star points scattering, pearls and droplets suspended; strong chiaroscuro, a silvery halo of light from the upper right outlining her figure, painterly texture, opulent and dreamy, no text, no watermark.",
+        "negative": "blurry, low quality, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, flat lighting, cluttered background, text, watermark, logo"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "16:9",
+          "style": "黑金流体古风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月1日 16:24",
+        "alt": "黑金流光 · 回眸与熔金星河",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -379,9 +434,8 @@
         "license": ""
       },
       "createdAt": "2027-01-01T08:24:59.450Z",
-      "updatedAt": "2027-01-01T08:24:59.450Z",
+      "updatedAt": "2027-01-01T08:39:25.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270101-162457.png"
       }
     },
