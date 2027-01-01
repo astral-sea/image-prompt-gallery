@@ -268,3 +268,14 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
 .gallery-band{padding-top:0}
 
 .sort-label{white-space:nowrap}
+
+/* 详情 Tab 切换（参照 Frame Atlas 详情页） */
+.detail-eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.14em;color:var(--ink-faint);margin:0 36px 10px 0;text-transform:uppercase}
+.detail-body h2{font-size:clamp(24px,2vw,32px);line-height:1.35}
+.detail-body .tags{margin:8px 0 4px}
+.detail-tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);margin:16px 0 0;overflow-x:auto;scrollbar-width:none}
+.detail-tabs button{flex:1;background:none;border:0;border-bottom:2px solid transparent;padding:10px 4px;font-size:14.5px;color:var(--ink-faint);cursor:pointer;white-space:nowrap;transition:color .15s}
+.detail-tabs button:hover{color:var(--ink)}
+.detail-tabs button[aria-selected="true"]{color:var(--ink);font-weight:650;border-bottom-color:var(--seal)}
+.detail-tab-panel{white-space:pre-wrap;word-break:break-word;font-size:15px;line-height:1.95;color:var(--ink-soft);padding:16px 2px 4px;min-height:120px}
+.detail-copy{width:100%;min-height:52px;border-radius:999px;font-size:15px;margin-top:14px}

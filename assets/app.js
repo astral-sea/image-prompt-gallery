@@ -303,17 +303,26 @@
           ? '<a href="' + escapeHtml(source.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(source.name) + "</a>"
           : escapeHtml(source.name)) + (source.license ? " · " + escapeHtml(source.license) : "") + "</p>"
       : "";
+    var tabs = [
+      { key: "primary", label: "主提示词", text: p.primary },
+      { key: "en", label: "英文提示词", text: p.en },
+      { key: "negative", label: "负面词", text: p.negative },
+      { key: "description", label: "说明", text: item.description }
+    ].filter(function (t) { return t.text; });
     $("detail-content").innerHTML =
       '<div class="detail-layout"><div class="detail-media">' + mediaHtml(item, true) + "</div>" +
-      '<div class="detail-body"><h2 id="detail-title">' + escapeHtml(item.title) + "</h2>" +
-      '<p class="meta-line">' + escapeHtml(meta) + (item.status === "draft" ? " · 草稿" : "") + "</p>" +
+      '<div class="detail-body">' +
+      '<p class="detail-eyebrow">' + escapeHtml(meta) + (item.status === "draft" ? " · 草稿" : "") + "</p>" +
+      '<h2 id="detail-title">' + escapeHtml(item.title) + "</h2>" +
       ((item.tags || []).length
         ? '<div class="tags">' + item.tags.map(function (t) {
             return '<span class="tag">' + escapeHtml(t) + "</span>"; }).join("") + "</div>" : "") +
-      (item.description ? "<p>" + escapeHtml(item.description) + "</p>" : "") +
-      promptBlock("主提示词", p.primary, "primary") +
-      promptBlock("英文提示词", p.en, "en") +
-      promptBlock("负面提示词", p.negative, "negative") +
+      '<div class="detail-tabs" role="tablist">' + tabs.map(function (t, i) {
+          return '<button type="button" role="tab" data-tab="' + t.key + '" aria-selected="' +
+            (i === 0) + '">' + t.label + "</button>"; }).join("") + "</div>" +
+      '<div class="detail-tab-panel" id="detail-tab-panel">' +
+        escapeHtml(tabs.length ? tabs[0].text : "") + "</div>" +
+      '<button class="btn btn-primary detail-copy" type="button" data-copy-current>⧉ 复制提示词</button>' +
       sourceHtml +
       '<div class="detail-actions">' +
         '<button class="btn" type="button" data-act="share">复制分享链接</button>' +
@@ -323,11 +332,17 @@
           : "") +
       "</div></div></div>";
     var dlg = $("detail-dialog");
-    dlg.querySelectorAll("[data-copy]").forEach(function (btn) {
+    var currentTab = tabs[0];
+    dlg.querySelectorAll("[data-tab]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var key = btn.dataset.copy;
-        copyText(p[key] || "", key === "en" ? "英文提示词" : key === "negative" ? "负面提示词" : "主提示词");
+        currentTab = tabs.filter(function (t) { return t.key === btn.dataset.tab; })[0];
+        dlg.querySelectorAll("[data-tab]").forEach(function (b) {
+          b.setAttribute("aria-selected", String(b === btn)); });
+        $("detail-tab-panel").textContent = currentTab ? currentTab.text : "";
       });
+    });
+    dlg.querySelector("[data-copy-current]").addEventListener("click", function () {
+      if (currentTab) copyText(currentTab.text, currentTab.label);
     });
     dlg.querySelector('[data-act="share"]').addEventListener("click", function () {
       copyText(location.origin + location.pathname + "#item/" + encodeURIComponent(item.id), "分享链接");
