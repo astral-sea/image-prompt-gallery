@@ -323,9 +323,7 @@
       '<div class="detail-tab-panel" id="detail-tab-panel">' +
         escapeHtml(tabs.length ? tabs[0].text : "") + "</div>" +
       '<button class="btn btn-primary detail-copy" type="button" data-copy-current>⧉ 复制提示词</button>' +
-      sourceHtml +
       '<div class="detail-actions">' +
-        '<button class="btn" type="button" data-act="share">复制分享链接</button>' +
         (isAdmin()
           ? '<button class="btn btn-primary" type="button" data-act="edit">编辑</button>' +
             '<button class="btn btn-danger" type="button" data-act="delete">删除</button>'
@@ -343,9 +341,6 @@
     });
     dlg.querySelector("[data-copy-current]").addEventListener("click", function () {
       if (currentTab) copyText(currentTab.text, currentTab.label);
-    });
-    dlg.querySelector('[data-act="share"]').addEventListener("click", function () {
-      copyText(location.origin + location.pathname + "#item/" + encodeURIComponent(item.id), "分享链接");
     });
     if (isAdmin()) {
       dlg.querySelector('[data-act="edit"]').addEventListener("click", function () {
