@@ -4,8 +4,8 @@
 支持分类筛选、类型筛选、关键词搜索（多词 AND）、排序、一键复制提示词与分享链接；
 只有管理员能上传、编辑、删除内容。
 
-- **公开访问**：https://yazhou-baize.github.io/image-prompt-gallery/
-- **仓库**：https://github.com/yazhou-baize/image-prompt-gallery
+- **公开访问**：https://astral-sea.github.io/image-prompt-gallery/
+- **仓库**：https://github.com/astral-sea/image-prompt-gallery
 - **管理员入口**：打开公开页面 → 右上角「管理员」→ 输入 GitHub Fine-grained Token（见下）
 
 ## 架构与存储
@@ -27,7 +27,7 @@ Deploy from a branch → `main` / root），每次提交到 `main` 后自动重�
 
 - 页面代码和仓库里**没有任何令牌或密钥**，访客拿到全部源码也无法写入。
 - 管理员在页面里输入一个 GitHub Fine-grained Token，页面先验证：
-  令牌属于站长账号 `yazhou-baize`，且对本仓库有写权限；验证通过才显示管理按钮。
+  令牌属于站长账号 `astral-sea`，且对本仓库有写权限；验证通过才显示管理按钮。
 - 增删改通过 GitHub Git Data API 原子提交（数据 JSON 与图片在同一个 commit），
   GitHub 服务端校验令牌权限——没有令牌的请求会被直接拒绝，不是靠前端隐藏按钮。
 - 令牌只保存在当前标签页的 `sessionStorage`，关闭标签页即清除；只发送给

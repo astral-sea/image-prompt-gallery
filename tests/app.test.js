@@ -5,8 +5,8 @@ const fs = require("fs");
 const path = require("path");
 
 global.window = { SITE_CONFIG: {
-  owner: "yazhou-baize", repo: "image-prompt-gallery", branch: "main",
-  dataPath: "data/prompts.json", uploadDir: "assets/uploads", adminLogin: "yazhou-baize"
+  owner: "astral-sea", repo: "image-prompt-gallery", branch: "main",
+  dataPath: "data/prompts.json", uploadDir: "assets/uploads", adminLogin: "astral-sea"
 }};
 const app = require("../assets/app.js");
 
