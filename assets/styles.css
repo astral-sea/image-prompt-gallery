@@ -285,3 +285,6 @@ legend{font-weight:700;font-size:var(--text-small);padding:0 6px}
 .gallery-col{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
 @media (max-width:900px){.gallery{gap:18px}}
 @media (max-width:560px){.gallery{gap:14px}}
+
+/* 角标：墨底金字拾光印 */
+.brand-mark{width:42px;height:42px;border-radius:10px;display:block}
