@@ -1,5 +1,5 @@
 "use strict";
-/* 拾光提示词库
+/* Shiguang Prompts
  * 访客：只读浏览（数据来自 data/prompts.json，媒体来自仓库 assets/）。
  * 管理员：用只授权本仓库 Contents 读写的 GitHub Fine-grained Token，
  *         通过 GitHub Git Data API 原子提交（数据 + 图片同一 commit）。
@@ -196,9 +196,9 @@
     state.items = state.data.items || [];
     state.categories = state.data.categories || [];
     if (state.data.site) {
-      $("site-title").textContent = state.data.site.title || "拾光提示词库";
+      $("site-title").textContent = state.data.site.title || "Shiguang Prompts";
       $("site-subtitle").textContent = state.data.site.subtitle || "";
-      document.title = (state.data.site.title || "拾光提示词库") + " · 图片与视频提示词";
+      document.title = (state.data.site.title || "Shiguang Prompts") + " · 图片与视频提示词";
     }
     renderAll();
     var m = location.hash.match(/^#item\/(.+)$/);
@@ -692,7 +692,7 @@
           generation: { model: "", params: {}, extra: {} },
           media: { kind: "image", alt: title, poster: "", durationSec: null,
                    mime: processed.mime, width: processed.width, height: processed.height },
-          source: { name: "拾光提示词库原创", url: "", license: "" },
+          source: { name: "Shiguang Prompts 原创", url: "", license: "" },
           createdAt: now.toISOString(), updatedAt: now.toISOString(),
           extra: { pendingAnalysis: true, originalFilename: file.name }
         };
