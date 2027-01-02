@@ -10,26 +10,33 @@
     {
       "id": "pending-pasted-20270102-212355-myegdg9zrtvb",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 1月2日 21:23",
-      "category": "未分类",
+      "status": "published",
+      "title": "画中人回眸 · 蓝金纱衣与樱花侧影",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "古风人像",
+        "露背纱衣",
+        "蓝金配色",
+        "樱花",
+        "画中画"
       ],
-      "description": "",
+      "description": "真人与画中侧影同框的画中画构图：蓝金纱衣的飘带与油画笔触的长发呼应，樱花前景虚化，暖金逆光勾出肩背线条。复刻要点是让画内人物的发饰、配色与真人一致，纱衣透光但不透肤。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "古风美人露背回眸，黑色盘发配蓝金花朵发簪与金色流苏，米白透纱广袖长裙缀白色小花刺绣，深蓝与金色飘带随风飞扬，一手轻抚身旁巨幅油画，画中是同一女子的侧影肖像、蓝金长发如油画笔触流淌，樱花枝条与虚化花瓣前景，暖金色夕阳光，细腻肌肤质感，写实与油画融合，9:16竖构图",
+        "en": "Elegant ancient-Chinese beauty glancing back over her bare shoulder, black updo with blue-and-gold floral hairpins and gold tassels, ivory sheer wide-sleeve gown with white floral embroidery, deep-blue and gold ribbons flowing in the wind, one hand touching a giant oil painting beside her depicting her own profile with painterly blue-gold hair, cherry blossom branches and blurred petals in foreground, warm golden-hour backlight, delicate skin texture, photorealism blended with oil painting, vertical 9:16 composition",
+        "negative": "多余手指，手指畸形，面部变形，低清晰度，过度曝光，服装不透光，画中人物与真人长相不一致，文字，水印"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "古风写实油画融合人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 1月2日 21:23",
+        "alt": "画中人回眸 · 蓝金纱衣与樱花侧影",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2027-01-02T13:23:57.479Z",
-      "updatedAt": "2027-01-02T13:23:57.479Z",
+      "updatedAt": "2027-01-02T21:30:47+08:00",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "pasted-20270102-212355.png"
       }
     },
