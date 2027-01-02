@@ -24,7 +24,8 @@
     ].join(" "));
   }
 
-  function filterItems(items, filters, isAdmin) {
+  function filterItems(items, filters, isAdmin, colCount) {
+    colCount = colCount === 2 ? 2 : 3;
     var keywords = normalizeText(filters.query).split(/\s+/).filter(Boolean);
     var out = items.filter(function (item) {
       if (!isAdmin && item.status !== "published") return false;
@@ -57,7 +58,7 @@
       // 保证每一列内部也竖横交替，不会出现两侧全竖、中间全横
       var mixed = [], pi = 0, li = 0, pos = 0;
       while (pi < portrait.length || li < landscape.length) {
-        var row = Math.floor(pos / 3), col = pos % 3;
+        var row = Math.floor(pos / colCount), col = pos % colCount;
         var wantPortrait = (row + col) % 2 === 0;
         if (wantPortrait && pi < portrait.length) mixed.push(portrait[pi++]);
         else if (!wantPortrait && li < landscape.length) mixed.push(landscape[li++]);
@@ -208,7 +209,7 @@
     }
   }
 
-  function visibleItems() { return filterItems(state.items, state.filters, isAdmin()); }
+  function visibleItems() { return filterItems(state.items, state.filters, isAdmin(), window.innerWidth > 900 ? 3 : 2); }
 
   function renderAll() { renderStats(); renderFilters(); renderGallery(); renderAdminChrome(); }
   var lastColCount = window.innerWidth > 900 ? 3 : 2;
