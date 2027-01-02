@@ -8,6 +8,48 @@
   ],
   "items": [
     {
+      "id": "pending-pasted-20270102-212355-myegdg9zrtvb",
+      "type": "image",
+      "status": "draft",
+      "title": "待解析图片 · 1月2日 21:23",
+      "category": "未分类",
+      "tags": [
+        "待解析"
+      ],
+      "description": "",
+      "prompt": {
+        "primary": "（待 Muse 解析图片后生成）",
+        "en": "",
+        "negative": ""
+      },
+      "generation": {
+        "model": "",
+        "params": {},
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "待解析图片 · 1月2日 21:23",
+        "poster": "",
+        "durationSec": null,
+        "mime": "image/webp",
+        "width": 940,
+        "height": 1674,
+        "src": "assets/uploads/pending-pasted-20270102-212355-myegdg9zrtvb.webp"
+      },
+      "source": {
+        "name": "Shiguang Prompts 原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2027-01-02T13:23:57.479Z",
+      "updatedAt": "2027-01-02T13:23:57.479Z",
+      "extra": {
+        "pendingAnalysis": true,
+        "originalFilename": "pasted-20270102-212355.png"
+      }
+    },
+    {
       "id": "pending-pasted-20270101-163249-mycqk8mfo1ec",
       "type": "image",
       "status": "published",
